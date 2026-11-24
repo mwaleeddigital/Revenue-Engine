@@ -1,0 +1,1205 @@
+{
+  "beaconrx.example": {
+    "name": "Beacon Rx",
+    "industry": "telehealth",
+    "employees": 18,
+    "region": "US-Central",
+    "signals": []
+  },
+  "nimbusbilling.example": {
+    "name": "Nimbus Billing",
+    "industry": "practice management",
+    "employees": 7,
+    "region": "US-East",
+    "signals": [
+      "x12 edi"
+    ]
+  },
+  "kindreddental.example": {
+    "name": "Kindred Dental",
+    "industry": "digital health",
+    "employees": 7,
+    "region": "US-Central",
+    "signals": [
+      "eligibility checks",
+      "prior authorization",
+      "raised funding"
+    ]
+  },
+  "granitechart.example": {
+    "name": "Granite Chart",
+    "industry": "revenue cycle management",
+    "employees": 7,
+    "region": "US-Central",
+    "signals": [
+      "eligibility checks"
+    ]
+  },
+  "juniperscribe.example": {
+    "name": "Juniper Scribe",
+    "industry": "revenue cycle management",
+    "employees": 120,
+    "region": "US-Central",
+    "signals": []
+  },
+  "evergreenpath.example": {
+    "name": "Evergreen Path",
+    "industry": "revenue cycle management",
+    "employees": 240,
+    "region": "US-East",
+    "signals": [
+      "claims processing"
+    ]
+  },
+  "granitehealth.example": {
+    "name": "Granite Health",
+    "industry": "practice management",
+    "employees": 1800,
+    "region": "US-West",
+    "signals": [
+      "x12 edi",
+      "hiring rcm engineer",
+      "claims processing"
+    ]
+  },
+  "cedartherapy.example": {
+    "name": "Cedar Therapy",
+    "industry": "digital health",
+    "employees": 60,
+    "region": "US-East",
+    "signals": [
+      "prior authorization"
+    ]
+  },
+  "juniperortho.example": {
+    "name": "Juniper Ortho",
+    "industry": "fintech",
+    "employees": 120,
+    "region": "US-Central",
+    "signals": [
+      "raised funding"
+    ]
+  },
+  "nimbusscribe.example": {
+    "name": "Nimbus Scribe",
+    "industry": "digital health",
+    "employees": 35,
+    "region": "US-West",
+    "signals": [
+      "raised funding",
+      "eligibility checks"
+    ]
+  },
+  "evergreendental.example": {
+    "name": "Evergreen Dental",
+    "industry": "healthcare analytics",
+    "employees": 240,
+    "region": "US-Central",
+    "signals": [
+      "x12 edi"
+    ]
+  },
+  "sparrowortho.example": {
+    "name": "Sparrow Ortho",
+    "industry": "practice management",
+    "employees": 18,
+    "region": "US-East",
+    "signals": [
+      "x12 edi",
+      "hiring rcm engineer",
+      "claims processing"
+    ]
+  },
+  "pulsetherapy.example": {
+    "name": "Pulse Therapy",
+    "industry": "behavioral health",
+    "employees": 900,
+    "region": "US-West",
+    "signals": [
+      "prior authorization",
+      "eligibility checks"
+    ]
+  },
+  "clearflow.example": {
+    "name": "Clear Flow",
+    "industry": "telehealth",
+    "employees": 18,
+    "region": "US-West",
+    "signals": [
+      "eligibility checks",
+      "raised funding"
+    ]
+  },
+  "juniperrx.example": {
+    "name": "Juniper Rx",
+    "industry": "healthcare analytics",
+    "employees": 480,
+    "region": "US-West",
+    "signals": [
+      "x12 edi"
+    ]
+  },
+  "brightflow.example": {
+    "name": "Bright Flow",
+    "industry": "telehealth",
+    "employees": 35,
+    "region": "US-West",
+    "signals": [
+      "raised funding"
+    ]
+  },
+  "copperscribe.example": {
+    "name": "Copper Scribe",
+    "industry": "logistics",
+    "employees": 60,
+    "region": "US-East",
+    "signals": []
+  },
+  "carepath.example": {
+    "name": "Care Path",
+    "industry": "digital health",
+    "employees": 7,
+    "region": "US-West",
+    "signals": [
+      "prior authorization"
+    ]
+  },
+  "brightcare.example": {
+    "name": "Bright Care",
+    "industry": "digital health",
+    "employees": 480,
+    "region": "US-Central",
+    "signals": [
+      "raised funding"
+    ]
+  },
+  "sparrowvision.example": {
+    "name": "Sparrow Vision",
+    "industry": "e-commerce",
+    "employees": 900,
+    "region": "US-Central",
+    "signals": []
+  },
+  "willowchart.example": {
+    "name": "Willow Chart",
+    "industry": "telehealth",
+    "employees": 18,
+    "region": "US-West",
+    "signals": [
+      "raised funding"
+    ]
+  },
+  "pulsebridge.example": {
+    "name": "Pulse Bridge",
+    "industry": "revenue cycle management",
+    "employees": 900,
+    "region": "US-East",
+    "signals": [
+      "claims processing"
+    ]
+  },
+  "beaconhealth.example": {
+    "name": "Beacon Health",
+    "industry": "revenue cycle management",
+    "employees": 1800,
+    "region": "US-East",
+    "signals": [
+      "x12 edi"
+    ]
+  },
+  "sparrowclaims.example": {
+    "name": "Sparrow Claims",
+    "industry": "revenue cycle management",
+    "employees": 480,
+    "region": "US-East",
+    "signals": [
+      "x12 edi"
+    ]
+  },
+  "cedarbilling.example": {
+    "name": "Cedar Billing",
+    "industry": "dental software",
+    "employees": 900,
+    "region": "US-West",
+    "signals": []
+  },
+  "northortho.example": {
+    "name": "North Ortho",
+    "industry": "telehealth",
+    "employees": 18,
+    "region": "US-Central",
+    "signals": []
+  },
+  "beaconcare.example": {
+    "name": "Beacon Care",
+    "industry": "dental software",
+    "employees": 1800,
+    "region": "US-East",
+    "signals": [
+      "eligibility checks"
+    ]
+  },
+  "lumenbilling.example": {
+    "name": "Lumen Billing",
+    "industry": "revenue cycle management",
+    "employees": 1800,
+    "region": "US-West",
+    "signals": []
+  },
+  "tandemdental.example": {
+    "name": "Tandem Dental",
+    "industry": "behavioral health",
+    "employees": 1800,
+    "region": "US-West",
+    "signals": [
+      "eligibility checks"
+    ]
+  },
+  "cedarledger.example": {
+    "name": "Cedar Ledger",
+    "industry": "practice management",
+    "employees": 60,
+    "region": "US-Central",
+    "signals": [
+      "claims processing",
+      "hiring rcm engineer"
+    ]
+  },
+  "orbitledger.example": {
+    "name": "Orbit Ledger",
+    "industry": "digital health",
+    "employees": 240,
+    "region": "US-Central",
+    "signals": [
+      "eligibility checks",
+      "prior authorization",
+      "raised funding"
+    ]
+  },
+  "northcare.example": {
+    "name": "North Care",
+    "industry": "digital health",
+    "employees": 900,
+    "region": "US-Central",
+    "signals": [
+      "raised funding",
+      "prior authorization"
+    ]
+  },
+  "careledger.example": {
+    "name": "Care Ledger",
+    "industry": "revenue cycle management",
+    "employees": 60,
+    "region": "US-West",
+    "signals": [
+      "eligibility checks",
+      "legacy clearinghouse",
+      "claims processing"
+    ]
+  },
+  "northbilling.example": {
+    "name": "North Billing",
+    "industry": "health insurance",
+    "employees": 18,
+    "region": "US-West",
+    "signals": []
+  },
+  "copperbridge.example": {
+    "name": "Copper Bridge",
+    "industry": "dental software",
+    "employees": 480,
+    "region": "US-Central",
+    "signals": [
+      "claims processing"
+    ]
+  },
+  "carechart.example": {
+    "name": "Care Chart",
+    "industry": "dental software",
+    "employees": 35,
+    "region": "US-East",
+    "signals": []
+  },
+  "vitalclaims.example": {
+    "name": "Vital Claims",
+    "industry": "digital health",
+    "employees": 35,
+    "region": "US-Central",
+    "signals": [
+      "prior authorization",
+      "raised funding",
+      "eligibility checks"
+    ]
+  },
+  "vitalrx.example": {
+    "name": "Vital Rx",
+    "industry": "revenue cycle management",
+    "employees": 1800,
+    "region": "US-Central",
+    "signals": []
+  },
+  "vitalscribe.example": {
+    "name": "Vital Scribe",
+    "industry": "logistics",
+    "employees": 60,
+    "region": "US-East",
+    "signals": []
+  },
+  "atlasbridge.example": {
+    "name": "Atlas Bridge",
+    "industry": "digital health",
+    "employees": 240,
+    "region": "US-West",
+    "signals": [
+      "prior authorization"
+    ]
+  },
+  "kindredrx.example": {
+    "name": "Kindred Rx",
+    "industry": "revenue cycle management",
+    "employees": 900,
+    "region": "US-Central",
+    "signals": [
+      "legacy clearinghouse",
+      "x12 edi"
+    ]
+  },
+  "lumenclaims.example": {
+    "name": "Lumen Claims",
+    "industry": "fintech",
+    "employees": 7,
+    "region": "US-East",
+    "signals": []
+  },
+  "brightrx.example": {
+    "name": "Bright Rx",
+    "industry": "dental software",
+    "employees": 1800,
+    "region": "US-East",
+    "signals": []
+  },
+  "beaconortho.example": {
+    "name": "Beacon Ortho",
+    "industry": "health insurance",
+    "employees": 1800,
+    "region": "US-East",
+    "signals": []
+  },
+  "summitbridge.example": {
+    "name": "Summit Bridge",
+    "industry": "digital health",
+    "employees": 1800,
+    "region": "US-West",
+    "signals": []
+  },
+  "willowclaims.example": {
+    "name": "Willow Claims",
+    "industry": "healthcare analytics",
+    "employees": 900,
+    "region": "US-West",
+    "signals": []
+  },
+  "sparrowbridge.example": {
+    "name": "Sparrow Bridge",
+    "industry": "behavioral health",
+    "employees": 1800,
+    "region": "US-Central",
+    "signals": [
+      "prior authorization"
+    ]
+  },
+  "lumenledger.example": {
+    "name": "Lumen Ledger",
+    "industry": "behavioral health",
+    "employees": 1800,
+    "region": "US-East",
+    "signals": [
+      "prior authorization"
+    ]
+  },
+  "nimbuschart.example": {
+    "name": "Nimbus Chart",
+    "industry": "dental software",
+    "employees": 60,
+    "region": "US-West",
+    "signals": []
+  },
+  "carebridge.example": {
+    "name": "Care Bridge",
+    "industry": "behavioral health",
+    "employees": 35,
+    "region": "US-Central",
+    "signals": []
+  },
+  "tandembilling.example": {
+    "name": "Tandem Billing",
+    "industry": "revenue cycle management",
+    "employees": 900,
+    "region": "US-East",
+    "signals": [
+      "claims processing"
+    ]
+  },
+  "orbitortho.example": {
+    "name": "Orbit Ortho",
+    "industry": "digital health",
+    "employees": 35,
+    "region": "US-Central",
+    "signals": [
+      "raised funding"
+    ]
+  },
+  "lumenchart.example": {
+    "name": "Lumen Chart",
+    "industry": "telehealth",
+    "employees": 240,
+    "region": "US-West",
+    "signals": []
+  },
+  "carebilling.example": {
+    "name": "Care Billing",
+    "industry": "revenue cycle management",
+    "employees": 900,
+    "region": "US-Central",
+    "signals": [
+      "claims processing",
+      "eligibility checks",
+      "x12 edi"
+    ]
+  },
+  "lumentherapy.example": {
+    "name": "Lumen Therapy",
+    "industry": "dental software",
+    "employees": 18,
+    "region": "US-East",
+    "signals": []
+  },
+  "nimbusdental.example": {
+    "name": "Nimbus Dental",
+    "industry": "digital health",
+    "employees": 35,
+    "region": "US-West",
+    "signals": []
+  },
+  "evergreencare.example": {
+    "name": "Evergreen Care",
+    "industry": "telehealth",
+    "employees": 1800,
+    "region": "US-Central",
+    "signals": [
+      "raised funding",
+      "eligibility checks"
+    ]
+  },
+  "carecare.example": {
+    "name": "Care Care",
+    "industry": "revenue cycle management",
+    "employees": 480,
+    "region": "US-East",
+    "signals": [
+      "x12 edi"
+    ]
+  },
+  "cleardental.example": {
+    "name": "Clear Dental",
+    "industry": "health insurance",
+    "employees": 60,
+    "region": "US-East",
+    "signals": []
+  },
+  "atlasclinic.example": {
+    "name": "Atlas Clinic",
+    "industry": "dental software",
+    "employees": 1800,
+    "region": "US-West",
+    "signals": [
+      "claims processing",
+      "eligibility checks"
+    ]
+  },
+  "pulseledger.example": {
+    "name": "Pulse Ledger",
+    "industry": "e-commerce",
+    "employees": 120,
+    "region": "US-East",
+    "signals": []
+  },
+  "brightbridge.example": {
+    "name": "Bright Bridge",
+    "industry": "e-commerce",
+    "employees": 1800,
+    "region": "US-East",
+    "signals": []
+  },
+  "juniperflow.example": {
+    "name": "Juniper Flow",
+    "industry": "dental software",
+    "employees": 120,
+    "region": "US-West",
+    "signals": [
+      "eligibility checks"
+    ]
+  },
+  "atlashealth.example": {
+    "name": "Atlas Health",
+    "industry": "revenue cycle management",
+    "employees": 1800,
+    "region": "US-West",
+    "signals": [
+      "eligibility checks"
+    ]
+  },
+  "meridianclinic.example": {
+    "name": "Meridian Clinic",
+    "industry": "behavioral health",
+    "employees": 480,
+    "region": "US-Central",
+    "signals": [
+      "prior authorization",
+      "eligibility checks"
+    ]
+  },
+  "summitvision.example": {
+    "name": "Summit Vision",
+    "industry": "digital health",
+    "employees": 480,
+    "region": "US-West",
+    "signals": [
+      "eligibility checks"
+    ]
+  },
+  "kindredpath.example": {
+    "name": "Kindred Path",
+    "industry": "revenue cycle management",
+    "employees": 1800,
+    "region": "US-Central",
+    "signals": [
+      "x12 edi",
+      "legacy clearinghouse",
+      "claims processing"
+    ]
+  },
+  "coppertherapy.example": {
+    "name": "Copper Therapy",
+    "industry": "revenue cycle management",
+    "employees": 35,
+    "region": "US-West",
+    "signals": [
+      "legacy clearinghouse"
+    ]
+  },
+  "clearcare.example": {
+    "name": "Clear Care",
+    "industry": "telehealth",
+    "employees": 1800,
+    "region": "US-West",
+    "signals": [
+      "eligibility checks"
+    ]
+  },
+  "harborbilling.example": {
+    "name": "Harbor Billing",
+    "industry": "digital health",
+    "employees": 480,
+    "region": "US-East",
+    "signals": [
+      "raised funding",
+      "prior authorization"
+    ]
+  },
+  "lumenbridge.example": {
+    "name": "Lumen Bridge",
+    "industry": "digital health",
+    "employees": 18,
+    "region": "US-West",
+    "signals": []
+  },
+  "carerx.example": {
+    "name": "Care Rx",
+    "industry": "telehealth",
+    "employees": 480,
+    "region": "US-East",
+    "signals": []
+  },
+  "junipertherapy.example": {
+    "name": "Juniper Therapy",
+    "industry": "behavioral health",
+    "employees": 1800,
+    "region": "US-East",
+    "signals": []
+  },
+  "evergreenchart.example": {
+    "name": "Evergreen Chart",
+    "industry": "healthcare analytics",
+    "employees": 35,
+    "region": "US-West",
+    "signals": [
+      "x12 edi"
+    ]
+  },
+  "pulsescribe.example": {
+    "name": "Pulse Scribe",
+    "industry": "healthcare analytics",
+    "employees": 1800,
+    "region": "US-Central",
+    "signals": []
+  },
+  "graniteclaims.example": {
+    "name": "Granite Claims",
+    "industry": "fintech",
+    "employees": 18,
+    "region": "US-East",
+    "signals": []
+  },
+  "pulserx.example": {
+    "name": "Pulse Rx",
+    "industry": "behavioral health",
+    "employees": 480,
+    "region": "US-West",
+    "signals": []
+  },
+  "willowhealth.example": {
+    "name": "Willow Health",
+    "industry": "practice management",
+    "employees": 900,
+    "region": "US-West",
+    "signals": [
+      "claims processing"
+    ]
+  },
+  "meridiandental.example": {
+    "name": "Meridian Dental",
+    "industry": "healthcare analytics",
+    "employees": 1800,
+    "region": "US-East",
+    "signals": []
+  },
+  "halcyonortho.example": {
+    "name": "Halcyon Ortho",
+    "industry": "digital health",
+    "employees": 120,
+    "region": "US-East",
+    "signals": []
+  },
+  "halcyonbridge.example": {
+    "name": "Halcyon Bridge",
+    "industry": "digital health",
+    "employees": 900,
+    "region": "US-West",
+    "signals": [
+      "eligibility checks",
+      "raised funding",
+      "prior authorization"
+    ]
+  },
+  "tandemtherapy.example": {
+    "name": "Tandem Therapy",
+    "industry": "practice management",
+    "employees": 7,
+    "region": "US-West",
+    "signals": [
+      "claims processing"
+    ]
+  },
+  "evergreenclinic.example": {
+    "name": "Evergreen Clinic",
+    "industry": "behavioral health",
+    "employees": 900,
+    "region": "US-West",
+    "signals": [
+      "prior authorization",
+      "eligibility checks"
+    ]
+  },
+  "meridianflow.example": {
+    "name": "Meridian Flow",
+    "industry": "healthcare analytics",
+    "employees": 120,
+    "region": "US-East",
+    "signals": []
+  },
+  "northclaims.example": {
+    "name": "North Claims",
+    "industry": "digital health",
+    "employees": 1800,
+    "region": "US-West",
+    "signals": []
+  },
+  "atlaschart.example": {
+    "name": "Atlas Chart",
+    "industry": "digital health",
+    "employees": 18,
+    "region": "US-Central",
+    "signals": [
+      "eligibility checks"
+    ]
+  },
+  "vitalcare.example": {
+    "name": "Vital Care",
+    "industry": "e-commerce",
+    "employees": 1800,
+    "region": "US-West",
+    "signals": []
+  },
+  "summitortho.example": {
+    "name": "Summit Ortho",
+    "industry": "e-commerce",
+    "employees": 480,
+    "region": "US-East",
+    "signals": []
+  },
+  "brightclaims.example": {
+    "name": "Bright Claims",
+    "industry": "e-commerce",
+    "employees": 480,
+    "region": "US-West",
+    "signals": []
+  },
+  "halcyonrx.example": {
+    "name": "Halcyon Rx",
+    "industry": "dental software",
+    "employees": 240,
+    "region": "US-East",
+    "signals": [
+      "claims processing",
+      "eligibility checks",
+      "legacy clearinghouse"
+    ]
+  },
+  "beaconchart.example": {
+    "name": "Beacon Chart",
+    "industry": "revenue cycle management",
+    "employees": 7,
+    "region": "US-Central",
+    "signals": [
+      "x12 edi"
+    ]
+  },
+  "atlasbilling.example": {
+    "name": "Atlas Billing",
+    "industry": "revenue cycle management",
+    "employees": 18,
+    "region": "US-West",
+    "signals": [
+      "legacy clearinghouse",
+      "eligibility checks",
+      "claims processing"
+    ]
+  },
+  "tandemrx.example": {
+    "name": "Tandem Rx",
+    "industry": "digital health",
+    "employees": 480,
+    "region": "US-Central",
+    "signals": [
+      "raised funding",
+      "eligibility checks"
+    ]
+  },
+  "cedarscribe.example": {
+    "name": "Cedar Scribe",
+    "industry": "fintech",
+    "employees": 1800,
+    "region": "US-Central",
+    "signals": [
+      "raised funding"
+    ]
+  },
+  "halcyondental.example": {
+    "name": "Halcyon Dental",
+    "industry": "revenue cycle management",
+    "employees": 900,
+    "region": "US-Central",
+    "signals": [
+      "eligibility checks",
+      "x12 edi",
+      "legacy clearinghouse"
+    ]
+  },
+  "northhealth.example": {
+    "name": "North Health",
+    "industry": "e-commerce",
+    "employees": 35,
+    "region": "US-West",
+    "signals": []
+  },
+  "kindredvision.example": {
+    "name": "Kindred Vision",
+    "industry": "digital health",
+    "employees": 120,
+    "region": "US-West",
+    "signals": [
+      "prior authorization",
+      "eligibility checks"
+    ]
+  },
+  "nimbuspath.example": {
+    "name": "Nimbus Path",
+    "industry": "behavioral health",
+    "employees": 60,
+    "region": "US-Central",
+    "signals": []
+  },
+  "northledger.example": {
+    "name": "North Ledger",
+    "industry": "dental software",
+    "employees": 900,
+    "region": "US-West",
+    "signals": [
+      "eligibility checks",
+      "legacy clearinghouse"
+    ]
+  },
+  "summitdental.example": {
+    "name": "Summit Dental",
+    "industry": "digital health",
+    "employees": 240,
+    "region": "US-East",
+    "signals": []
+  },
+  "cedarcare.example": {
+    "name": "Cedar Care",
+    "industry": "health insurance",
+    "employees": 7,
+    "region": "US-Central",
+    "signals": []
+  },
+  "kindredchart.example": {
+    "name": "Kindred Chart",
+    "industry": "dental software",
+    "employees": 480,
+    "region": "US-West",
+    "signals": [
+      "claims processing"
+    ]
+  },
+  "pulseortho.example": {
+    "name": "Pulse Ortho",
+    "industry": "digital health",
+    "employees": 35,
+    "region": "US-Central",
+    "signals": [
+      "prior authorization",
+      "eligibility checks"
+    ]
+  },
+  "summitchart.example": {
+    "name": "Summit Chart",
+    "industry": "telehealth",
+    "employees": 480,
+    "region": "US-West",
+    "signals": [
+      "eligibility checks"
+    ]
+  },
+  "vitalhealth.example": {
+    "name": "Vital Health",
+    "industry": "dental software",
+    "employees": 900,
+    "region": "US-East",
+    "signals": [
+      "eligibility checks",
+      "claims processing",
+      "legacy clearinghouse"
+    ]
+  },
+  "meridianledger.example": {
+    "name": "Meridian Ledger",
+    "industry": "health insurance",
+    "employees": 35,
+    "region": "US-East",
+    "signals": []
+  },
+  "lumenclinic.example": {
+    "name": "Lumen Clinic",
+    "industry": "e-commerce",
+    "employees": 18,
+    "region": "US-Central",
+    "signals": []
+  },
+  "pulseclaims.example": {
+    "name": "Pulse Claims",
+    "industry": "health insurance",
+    "employees": 7,
+    "region": "US-Central",
+    "signals": []
+  },
+  "lumenscribe.example": {
+    "name": "Lumen Scribe",
+    "industry": "behavioral health",
+    "employees": 18,
+    "region": "US-East",
+    "signals": []
+  },
+  "juniperbridge.example": {
+    "name": "Juniper Bridge",
+    "industry": "telehealth",
+    "employees": 7,
+    "region": "US-East",
+    "signals": []
+  },
+  "willowtherapy.example": {
+    "name": "Willow Therapy",
+    "industry": "logistics",
+    "employees": 240,
+    "region": "US-Central",
+    "signals": []
+  },
+  "willowledger.example": {
+    "name": "Willow Ledger",
+    "industry": "revenue cycle management",
+    "employees": 120,
+    "region": "US-East",
+    "signals": [
+      "claims processing",
+      "legacy clearinghouse",
+      "eligibility checks"
+    ]
+  },
+  "evergreenscribe.example": {
+    "name": "Evergreen Scribe",
+    "industry": "revenue cycle management",
+    "employees": 480,
+    "region": "US-West",
+    "signals": [
+      "eligibility checks"
+    ]
+  },
+  "coppervision.example": {
+    "name": "Copper Vision",
+    "industry": "healthcare analytics",
+    "employees": 480,
+    "region": "US-East",
+    "signals": [
+      "x12 edi"
+    ]
+  },
+  "juniperdental.example": {
+    "name": "Juniper Dental",
+    "industry": "digital health",
+    "employees": 120,
+    "region": "US-East",
+    "signals": [
+      "eligibility checks"
+    ]
+  },
+  "atlastherapy.example": {
+    "name": "Atlas Therapy",
+    "industry": "revenue cycle management",
+    "employees": 35,
+    "region": "US-East",
+    "signals": [
+      "legacy clearinghouse",
+      "eligibility checks",
+      "claims processing"
+    ]
+  },
+  "sparrowrx.example": {
+    "name": "Sparrow Rx",
+    "industry": "e-commerce",
+    "employees": 60,
+    "region": "US-East",
+    "signals": []
+  },
+  "kindredhealth.example": {
+    "name": "Kindred Health",
+    "industry": "healthcare analytics",
+    "employees": 480,
+    "region": "US-West",
+    "signals": []
+  },
+  "halcyonclinic.example": {
+    "name": "Halcyon Clinic",
+    "industry": "logistics",
+    "employees": 240,
+    "region": "US-East",
+    "signals": []
+  },
+  "cedarvision.example": {
+    "name": "Cedar Vision",
+    "industry": "dental software",
+    "employees": 7,
+    "region": "US-East",
+    "signals": []
+  },
+  "atlasdental.example": {
+    "name": "Atlas Dental",
+    "industry": "telehealth",
+    "employees": 1800,
+    "region": "US-East",
+    "signals": []
+  },
+  "orbitbilling.example": {
+    "name": "Orbit Billing",
+    "industry": "healthcare analytics",
+    "employees": 480,
+    "region": "US-East",
+    "signals": [
+      "x12 edi"
+    ]
+  },
+  "copperortho.example": {
+    "name": "Copper Ortho",
+    "industry": "digital health",
+    "employees": 60,
+    "region": "US-West",
+    "signals": [
+      "raised funding",
+      "prior authorization",
+      "eligibility checks"
+    ]
+  },
+  "tandemscribe.example": {
+    "name": "Tandem Scribe",
+    "industry": "digital health",
+    "employees": 7,
+    "region": "US-West",
+    "signals": [
+      "eligibility checks",
+      "raised funding",
+      "prior authorization"
+    ]
+  },
+  "pulsecare.example": {
+    "name": "Pulse Care",
+    "industry": "digital health",
+    "employees": 240,
+    "region": "US-West",
+    "signals": []
+  },
+  "atlasvision.example": {
+    "name": "Atlas Vision",
+    "industry": "e-commerce",
+    "employees": 120,
+    "region": "US-Central",
+    "signals": []
+  },
+  "clearledger.example": {
+    "name": "Clear Ledger",
+    "industry": "revenue cycle management",
+    "employees": 480,
+    "region": "US-West",
+    "signals": [
+      "legacy clearinghouse",
+      "eligibility checks",
+      "claims processing"
+    ]
+  },
+  "northpath.example": {
+    "name": "North Path",
+    "industry": "revenue cycle management",
+    "employees": 35,
+    "region": "US-Central",
+    "signals": [
+      "eligibility checks",
+      "legacy clearinghouse"
+    ]
+  },
+  "beaconflow.example": {
+    "name": "Beacon Flow",
+    "industry": "telehealth",
+    "employees": 18,
+    "region": "US-Central",
+    "signals": [
+      "eligibility checks",
+      "raised funding"
+    ]
+  },
+  "brightledger.example": {
+    "name": "Bright Ledger",
+    "industry": "dental software",
+    "employees": 900,
+    "region": "US-Central",
+    "signals": []
+  },
+  "willowvision.example": {
+    "name": "Willow Vision",
+    "industry": "digital health",
+    "employees": 18,
+    "region": "US-East",
+    "signals": [
+      "raised funding",
+      "eligibility checks",
+      "prior authorization"
+    ]
+  },
+  "northflow.example": {
+    "name": "North Flow",
+    "industry": "digital health",
+    "employees": 480,
+    "region": "US-West",
+    "signals": [
+      "prior authorization"
+    ]
+  },
+  "evergreenledger.example": {
+    "name": "Evergreen Ledger",
+    "industry": "healthcare analytics",
+    "employees": 120,
+    "region": "US-West",
+    "signals": []
+  },
+  "atlascare.example": {
+    "name": "Atlas Care",
+    "industry": "telehealth",
+    "employees": 120,
+    "region": "US-East",
+    "signals": [
+      "raised funding",
+      "eligibility checks"
+    ]
+  },
+  "summitrx.example": {
+    "name": "Summit Rx",
+    "industry": "digital health",
+    "employees": 240,
+    "region": "US-East",
+    "signals": [
+      "raised funding"
+    ]
+  },
+  "atlasledger.example": {
+    "name": "Atlas Ledger",
+    "industry": "dental software",
+    "employees": 18,
+    "region": "US-Central",
+    "signals": [
+      "claims processing"
+    ]
+  },
+  "pulseclinic.example": {
+    "name": "Pulse Clinic",
+    "industry": "revenue cycle management",
+    "employees": 900,
+    "region": "US-West",
+    "signals": [
+      "claims processing"
+    ]
+  },
+  "juniperledger.example": {
+    "name": "Juniper Ledger",
+    "industry": "revenue cycle management",
+    "employees": 60,
+    "region": "US-East",
+    "signals": [
+      "x12 edi"
+    ]
+  },
+  "lumenpath.example": {
+    "name": "Lumen Path",
+    "industry": "dental software",
+    "employees": 7,
+    "region": "US-East",
+    "signals": [
+      "legacy clearinghouse",
+      "claims processing"
+    ]
+  },
+  "harborhealth.example": {
+    "name": "Harbor Health",
+    "industry": "telehealth",
+    "employees": 7,
+    "region": "US-East",
+    "signals": []
+  }
+}

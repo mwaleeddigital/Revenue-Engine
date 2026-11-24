@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revenue Engine · Executive Dashboard</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-subtle: #f1f5f9;
+  --surface-hover: #f8fafc;
+  --border: #e2e8f0;
+  --border-focus: #cbd5e1;
+  --border-subtle: #edf2f7;
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-faint: #94a3b8;
+
+  --accent: #2563eb;
+  --accent-light: #3b82f6;
+  --accent-subtle: rgba(37, 99, 235, 0.08);
+
+  --series-1: #0284c7;
+  --series-2: #ea580c;
+  --success: #10b981;
+  --success-subtle: rgba(16, 185, 129, 0.1);
+  --warning: #f59e0b;
+  --purple: #8b5cf6;
+  --purple-subtle: rgba(139, 92, 246, 0.1);
+
+  --grid: #e2e8f0;
+  --bar-track: #f1f5f9;
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.04);
+  --shadow-card: 0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 1px 2px -1px rgba(0, 0, 0, 0.03);
+  --shadow-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -4px rgba(0, 0, 0, 0.03);
+  --tooltip-bg: rgba(255, 255, 255, 0.96);
+  --tooltip-border: rgba(226, 232, 240, 0.9);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #090a0f;
+    --surface: #11131c;
+    --surface-subtle: #171b26;
+    --surface-hover: #1a1f2c;
+    --border: rgba(255, 255, 255, 0.08);
+    --border-focus: rgba(255, 255, 255, 0.18);
+    --border-subtle: rgba(255, 255, 255, 0.04);
+
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --text-muted: #64748b;
+    --text-faint: #475569;
+
+    --accent: #60a5fa;
+    --accent-light: #93c5fd;
+    --accent-subtle: rgba(96, 165, 250, 0.12);
+
+    --series-1: #38bdf8;
+    --series-2: #fb923c;
+    --success: #34d399;
+    --success-subtle: rgba(52, 211, 153, 0.12);
+    --warning: #fbbf24;
+    --purple: #a78bfa;
+    --purple-subtle: rgba(167, 139, 250, 0.12);
+
+    --grid: rgba(255, 255, 255, 0.06);
+    --bar-track: rgba(255, 255, 255, 0.05);
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.4);
+    --shadow-card: 0 1px 3px 0 rgba(0, 0, 0, 0.4), 0 1px 2px -1px rgba(0, 0, 0, 0.3);
+    --shadow-hover: 0 12px 24px -4px rgba(0, 0, 0, 0.7);
+    --tooltip-bg: rgba(17, 19, 28, 0.96);
+    --tooltip-border: rgba(255, 255, 255, 0.12);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #090a0f;
+  --surface: #11131c;
+  --surface-subtle: #171b26;
+  --surface-hover: #1a1f2c;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-focus: rgba(255, 255, 255, 0.18);
+  --border-subtle: rgba(255, 255, 255, 0.04);
+
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --text-faint: #475569;
+
+  --accent: #60a5fa;
+  --accent-light: #93c5fd;
+  --accent-subtle: rgba(96, 165, 250, 0.12);
+
+  --series-1: #38bdf8;
+  --series-2: #fb923c;
+  --success: #34d399;
+  --success-subtle: rgba(52, 211, 153, 0.12);
+  --warning: #fbbf24;
+  --purple: #a78bfa;
+  --purple-subtle: rgba(167, 139, 250, 0.12);
+
+  --grid: rgba(255, 255, 255, 0.06);
+  --bar-track: rgba(255, 255, 255, 0.05);
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.4);
+  --shadow-card: 0 1px 3px 0 rgba(0, 0, 0, 0.4), 0 1px 2px -1px rgba(0, 0, 0, 0.3);
+  --shadow-hover: 0 12px 24px -4px rgba(0, 0, 0, 0.7);
+  --tooltip-bg: rgba(17, 19, 28, 0.96);
+  --tooltip-border: rgba(255, 255, 255, 0.12);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text-primary);
+  font: 13.5px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+main { max-width: 1180px; margin: 0 auto; padding: 28px 20px 80px; }
+
+/* --- Header --- */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 24px;
+}
+.brand { display: flex; align-items: center; gap: 14px; }
+.brand-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--purple) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+.brand-title-wrap { display: flex; align-items: baseline; gap: 10px; }
+h1 { font-size: 22px; font-weight: 700; margin: 0; letter-spacing: -0.025em; }
+.tagline { font-size: 13px; color: var(--text-muted); margin: 3px 0 0; }
+.brand-badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+}
+
+.header-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--success);
+  background: var(--success-subtle);
+  padding: 5px 11px;
+  border-radius: 20px;
+}
+.pulse-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 0 2px currentColor;
+  animation: pulse 2s infinite ease-in-out;
+}
+@keyframes pulse {
+  0% { opacity: 1; transform: scale(0.95); }
+  50% { opacity: 0.4; transform: scale(1.2); }
+  100% { opacity: 1; transform: scale(0.95); }
+}
+.meta-chip {
+  font-size: 12px;
+  color: var(--text-muted);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 5px 11px;
+  border-radius: 20px;
+}
+.theme-btn {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.15s ease;
+}
+.theme-btn:hover { background: var(--surface-subtle); color: var(--text-primary); border-color: var(--border-focus); }
+
+/* --- KPIs Grid --- */
+.kpis-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
+  margin-bottom: 20px;
+}
+@media (max-width: 1040px) { .kpis-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 640px) { .kpis-grid { grid-template-columns: repeat(2, 1fr); } }
+
+.kpi-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 18px;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.kpi-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
+.kpi-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.kpi-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+.kpi-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.kpi-icon-accent { background: var(--accent-subtle); color: var(--accent); }
+.kpi-icon-series-1 { background: rgba(2, 132, 199, 0.1); color: var(--series-1); }
+.kpi-icon-series-2 { background: rgba(234, 88, 12, 0.1); color: var(--series-2); }
+.kpi-icon-success { background: var(--success-subtle); color: var(--success); }
+.kpi-icon-purple { background: var(--purple-subtle); color: var(--purple); }
+
+.kpi-value {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+  margin: 0 0 4px;
+  color: var(--text-primary);
+}
+.kpi-sub { font-size: 12px; color: var(--text-secondary); }
+
+/* --- Cards & Grid --- */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px 22px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-card);
+  min-width: 0;
+}
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+.card-title-group h2 {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin: 0 0 3px;
+}
+.card-title-group p { color: var(--text-secondary); font-size: 13px; margin: 0; }
+
+.legend-group { display: flex; align-items: center; gap: 14px; font-size: 12.5px; }
+.legend-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 3px 10px;
+  border-radius: 12px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+}
+.legend-dot { width: 8px; height: 8px; border-radius: 50%; }
+
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+@media (max-width: 840px) { .grid2 { grid-template-columns: 1fr; } }
+
+/* --- Charts --- */
+.chart { width: 100%; height: auto; display: block; overflow: visible; }
+.chart .grid { stroke: var(--grid); stroke-width: 1; stroke-dasharray: 3 3; }
+.chart .tick { fill: var(--text-muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+.chart .axis-label { fill: var(--text-secondary); font-size: 12px; font-weight: 500; }
+.chart .bar-value { fill: var(--text-primary); font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.chart .bar-detail { fill: var(--text-muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+.chart .dlabel { font-size: 12px; font-weight: 600; }
+.chart .line-smooth { fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.chart .area-fill { opacity: 0.9; }
+.chart .point-dot { fill: var(--surface); stroke-width: 2.2; }
+.chart .bar-track { fill: var(--bar-track); }
+.chart .bar-fill { transition: width 0.3s ease; }
+.chart .hit { fill: transparent; cursor: pointer; }
+.chart .crosshair { stroke: var(--text-muted); stroke-width: 1; stroke-dasharray: 3 3; opacity: 0; pointer-events: none; }
+.chart:hover .crosshair.on { opacity: 0.7; }
+
+/* --- Split A/B Cards --- */
+.ab-split-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.ab-card {
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+}
+.ab-card-winner {
+  border-color: rgba(16, 185, 129, 0.4);
+  background: var(--success-subtle);
+}
+.ab-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.ab-title { font-size: 12px; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; }
+.ab-rate { font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--text-primary); }
+.ab-metrics { display: flex; gap: 12px; font-size: 12px; color: var(--text-secondary); margin-top: 4px; }
+
+.verdict-box {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+.verdict-box.verdict-win {
+  background: var(--success-subtle);
+  border-color: rgba(16, 185, 129, 0.3);
+  color: var(--text-primary);
+}
+
+/* --- Hygiene Grid --- */
+.hygiene-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 16px;
+}
+@media (max-width: 500px) { .hygiene-summary { grid-template-columns: repeat(2, 1fr); } }
+.hygiene-tile {
+  padding: 10px 12px;
+  border-radius: 9px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  text-align: center;
+}
+.hygiene-tile-val { font-size: 18px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--text-primary); }
+.hygiene-tile-lbl { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+
+/* --- Tables --- */
+.table-wrap { overflow-x: auto; margin-top: 4px; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+th {
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: var(--surface-subtle);
+  border-top: 1px solid var(--border);
+}
+tbody tr:hover { background: var(--surface-hover); }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* Badges & Pills */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+.badge-dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.badge-tier-a { background: var(--success-subtle); color: var(--success); border: 1px solid rgba(16, 185, 129, 0.3); }
+.badge-tier-b { background: var(--accent-subtle); color: var(--accent); border: 1px solid rgba(37, 99, 235, 0.2); }
+.badge-tier-c { background: var(--surface-subtle); color: var(--text-muted); border: 1px solid var(--border); }
+.badge-success { background: var(--success-subtle); color: var(--success); }
+.badge-neutral { background: var(--surface-subtle); color: var(--text-muted); }
+
+.score-pill {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary);
+}
+.score-pill b { font-size: 13px; color: var(--accent); }
+
+.route-pill {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  background: var(--surface-subtle);
+  padding: 2px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+}
+.route-pill small { color: var(--text-muted); }
+
+.chips-wrap { display: flex; flex-wrap: wrap; gap: 4px; max-width: 480px; }
+.chip {
+  font-size: 11px;
+  padding: 2px 7px;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+.chip b { color: var(--accent); }
+.chip-industry { border-color: rgba(37, 99, 235, 0.25); }
+.chip-signal { border-color: rgba(16, 185, 129, 0.25); }
+
+.owner-cell { display: flex; align-items: center; gap: 10px; }
+.avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--accent-subtle);
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+}
+.avatar-sm { width: 24px; height: 24px; font-size: 10px; }
+.owner-info { display: flex; flex-direction: column; }
+.owner-name { font-weight: 600; color: var(--text-primary); }
+.owner-email { font-size: 11px; color: var(--text-muted); }
+
+.co-cell { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+.contact-cell { display: flex; flex-direction: column; }
+.contact-cell b { font-weight: 600; }
+.contact-cell span { font-size: 11px; color: var(--text-muted); }
+
+.win-rate-cell { display: flex; align-items: center; gap: 8px; }
+.win-track { width: 70px; height: 6px; border-radius: 3px; background: var(--bar-track); overflow: hidden; }
+.win-fill { height: 100%; border-radius: 3px; }
+.win-val { font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+details { margin-top: 14px; }
+summary {
+  cursor: pointer;
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  user-select: none;
+}
+summary:hover { color: var(--accent); }
+
+/* --- Tooltip --- */
+#tip {
+  position: fixed;
+  pointer-events: none;
+  background: var(--tooltip-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--tooltip-border);
+  border-radius: 9px;
+  padding: 10px 12px;
+  font-size: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+  display: none;
+  z-index: 100;
+  min-width: 170px;
+}
+#tip b { display: block; margin-bottom: 6px; font-size: 12px; font-weight: 600; }
+#tip .r { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-top: 3px; color: var(--text-secondary); }
+#tip .r span:last-child { color: var(--text-primary); font-weight: 600; font-variant-numeric: tabular-nums; }
+#tip .sw { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+
+footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--text-muted);
+  font-size: 12px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+@media print {
+  body { background: #fff !important; color: #000 !important; }
+  .card { border: 1px solid #ddd; box-shadow: none; break-inside: avoid; }
+  .theme-btn, .status-pill { display: none; }
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">
+      <div class="brand-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>
+        </svg>
+      </div>
+      <div>
+        <div class="brand-title-wrap">
+          <h1>Revenue Engine</h1>
+          <span class="brand-badge">Executive BI</span>
+        </div>
+        <p class="tagline">Lead intake → dedupe → enrichment → ICP scoring → CRM routing → billing sync → warehouse.</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <div class="status-pill"><span class="pulse-dot"></span> Warehouse Synced</div>
+      <div class="meta-chip">2026-11-24 07:07 UTC</div>
+      <button class="theme-btn" id="theme-toggle" aria-label="Toggle theme">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+        </svg>
+        <span id="theme-label">Theme</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="kpis-grid"><div class="kpi-card">  <div class="kpi-top">    <span class="kpi-label">Open Pipeline</span>    <div class="kpi-icon kpi-icon-accent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>  </div>  <div class="kpi-value">$2.21M</div>  <div class="kpi-sub">35 open deals</div></div><div class="kpi-card">  <div class="kpi-top">    <span class="kpi-label">Bookings (All-Time)</span>    <div class="kpi-icon kpi-icon-series-1"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.45 1-1 1H7"/><path d="M14 14.66V17c0 .55.45 1 1 1h2"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></div>  </div>  <div class="kpi-value">$2.80M</div>  <div class="kpi-sub">closed-won deal value</div></div><div class="kpi-card">  <div class="kpi-top">    <span class="kpi-label">Billed Revenue</span>    <div class="kpi-icon kpi-icon-series-2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg></div>  </div>  <div class="kpi-value">$1.03M</div>  <div class="kpi-sub">paid Stripe invoices</div></div><div class="kpi-card">  <div class="kpi-top">    <span class="kpi-label">Win Rate</span>    <div class="kpi-icon kpi-icon-success"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m10 15 5-3-5-3v6Z"/></svg></div>  </div>  <div class="kpi-value">72.0%</div>  <div class="kpi-sub">won ÷ (won + lost)</div></div><div class="kpi-card">  <div class="kpi-top">    <span class="kpi-label">Avg Deal Size</span>    <div class="kpi-icon kpi-icon-purple"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" x2="12" y1="22.08" y2="12"/></svg></div>  </div>  <div class="kpi-value">$78K</div>  <div class="kpi-sub">closed-won average</div></div><div class="kpi-card">  <div class="kpi-top">    <span class="kpi-label">Leads Processed</span>    <div class="kpi-icon kpi-icon-accent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>  </div>  <div class="kpi-value">259</div>  <div class="kpi-sub">after dedupe &amp; hygiene</div></div></section>
+
+  <section class="card">
+    <div class="card-header">
+      <div class="card-title-group">
+        <h2>Bookings vs billed revenue</h2>
+        <p>Monthly closed-won deal value against cash actually invoiced and paid, last 12 months.</p>
+      </div>
+      <div class="legend-group">
+        <span class="legend-pill"><i class="legend-dot" style="background:var(--series-1)"></i>Bookings <b>$2.80M</b></span>
+        <span class="legend-pill"><i class="legend-dot" style="background:var(--series-2)"></i>Billed <b>$1.03M</b></span>
+      </div>
+    </div>
+    <svg viewBox="0 0 1040 310" class="chart chart-line-main" role="img" aria-label="Monthly bookings and billed revenue"><defs>  <linearGradient id="grad-series-1" x1="0" y1="0" x2="0" y2="1">    <stop offset="0%" stop-color="var(--series-1)" stop-opacity="0.25"/>    <stop offset="100%" stop-color="var(--series-1)" stop-opacity="0.0"/>  </linearGradient>  <linearGradient id="grad-series-2" x1="0" y1="0" x2="0" y2="1">    <stop offset="0%" stop-color="var(--series-2)" stop-opacity="0.20"/>    <stop offset="100%" stop-color="var(--series-2)" stop-opacity="0.0"/>  </linearGradient></defs><line class="grid" x1="64" x2="956" y1="274.0" y2="274.0"/><text class="tick y-tick" x="52" y="278.0" text-anchor="end">$0</text><line class="grid" x1="64" x2="956" y1="211.5" y2="211.5"/><text class="tick y-tick" x="52" y="215.5" text-anchor="end">$250K</text><line class="grid" x1="64" x2="956" y1="149.0" y2="149.0"/><text class="tick y-tick" x="52" y="153.0" text-anchor="end">$500K</text><line class="grid" x1="64" x2="956" y1="86.5" y2="86.5"/><text class="tick y-tick" x="52" y="90.5" text-anchor="end">$750K</text><line class="grid" x1="64" x2="956" y1="24.0" y2="24.0"/><text class="tick y-tick" x="52" y="28.0" text-anchor="end">$1.00M</text><text class="tick x-tick" x="64.0" y="300" text-anchor="middle">Feb 26</text><text class="tick x-tick" x="163.1" y="300" text-anchor="middle">Mar 26</text><text class="tick x-tick" x="262.2" y="300" text-anchor="middle">Apr 26</text><text class="tick x-tick" x="361.3" y="300" text-anchor="middle">May 26</text><text class="tick x-tick" x="460.4" y="300" text-anchor="middle">Jun 26</text><text class="tick x-tick" x="559.6" y="300" text-anchor="middle">Jul 26</text><text class="tick x-tick" x="658.7" y="300" text-anchor="middle">Aug 26</text><text class="tick x-tick" x="757.8" y="300" text-anchor="middle">Sep 26</text><text class="tick x-tick" x="856.9" y="300" text-anchor="middle">Oct 26</text><text class="tick x-tick" x="956.0" y="300" text-anchor="middle">Nov 26</text><path class="area-fill" fill="url(#grad-series-1)" d="M 64.0,249.2 C 80.5,247.4 130.1,251.6 163.1,237.9 C 196.1,224.2 229.2,166.1 262.2,167.1 C 295.3,168.1 328.3,228.3 361.3,243.9 C 394.4,259.4 427.4,274.0 460.4,260.5 C 493.5,243.8 526.5,145.8 559.6,143.8 C 592.6,141.8 625.6,240.6 658.7,248.5 C 691.7,256.4 724.7,194.7 757.8,191.2 C 790.8,187.8 823.9,248.0 856.9,227.6 C 889.9,207.3 939.5,95.6 956.0,69.2 L 956.0,274.0 L 64.0,274.0 Z"/><path class="line-smooth" style="stroke:var(--series-1)" d="M 64.0,249.2 C 80.5,247.4 130.1,251.6 163.1,237.9 C 196.1,224.2 229.2,166.1 262.2,167.1 C 295.3,168.1 328.3,228.3 361.3,243.9 C 394.4,259.4 427.4,274.0 460.4,260.5 C 493.5,243.8 526.5,145.8 559.6,143.8 C 592.6,141.8 625.6,240.6 658.7,248.5 C 691.7,256.4 724.7,194.7 757.8,191.2 C 790.8,187.8 823.9,248.0 856.9,227.6 C 889.9,207.3 939.5,95.6 956.0,69.2"/><circle class="point-dot" cx="64.0" cy="249.2" r="3.5" style="stroke:var(--series-1)"/><circle class="point-dot" cx="163.1" cy="237.9" r="3.5" style="stroke:var(--series-1)"/><circle class="point-dot" cx="262.2" cy="167.1" r="3.5" style="stroke:var(--series-1)"/><circle class="point-dot" cx="361.3" cy="243.9" r="3.5" style="stroke:var(--series-1)"/><circle class="point-dot" cx="460.4" cy="260.5" r="3.5" style="stroke:var(--series-1)"/><circle class="point-dot" cx="559.6" cy="143.8" r="3.5" style="stroke:var(--series-1)"/><circle class="point-dot" cx="658.7" cy="248.5" r="3.5" style="stroke:var(--series-1)"/><circle class="point-dot" cx="757.8" cy="191.2" r="3.5" style="stroke:var(--series-1)"/><circle class="point-dot" cx="856.9" cy="227.6" r="3.5" style="stroke:var(--series-1)"/><circle class="point-dot" cx="956.0" cy="69.2" r="3.5" style="stroke:var(--series-1)"/><text class="dlabel" x="966.0" y="73.2" style="fill:var(--series-1)">Bookings</text><path class="area-fill" fill="url(#grad-series-2)" d="M 64.0,271.6 C 80.5,271.0 130.1,270.4 163.1,268.3 C 196.1,266.2 229.2,261.3 262.2,259.3 C 295.3,257.3 328.3,256.8 361.3,256.3 C 394.4,255.8 427.4,258.6 460.4,256.4 C 493.5,254.2 526.5,245.2 559.6,242.8 C 592.6,240.4 625.6,243.4 658.7,241.9 C 691.7,240.5 724.7,236.2 757.8,234.3 C 790.8,232.4 823.9,232.4 856.9,230.3 C 889.9,228.1 939.5,222.7 956.0,221.2 L 956.0,274.0 L 64.0,274.0 Z"/><path class="line-smooth" style="stroke:var(--series-2)" d="M 64.0,271.6 C 80.5,271.0 130.1,270.4 163.1,268.3 C 196.1,266.2 229.2,261.3 262.2,259.3 C 295.3,257.3 328.3,256.8 361.3,256.3 C 394.4,255.8 427.4,258.6 460.4,256.4 C 493.5,254.2 526.5,245.2 559.6,242.8 C 592.6,240.4 625.6,243.4 658.7,241.9 C 691.7,240.5 724.7,236.2 757.8,234.3 C 790.8,232.4 823.9,232.4 856.9,230.3 C 889.9,228.1 939.5,222.7 956.0,221.2"/><circle class="point-dot" cx="64.0" cy="271.6" r="3.5" style="stroke:var(--series-2)"/><circle class="point-dot" cx="163.1" cy="268.3" r="3.5" style="stroke:var(--series-2)"/><circle class="point-dot" cx="262.2" cy="259.3" r="3.5" style="stroke:var(--series-2)"/><circle class="point-dot" cx="361.3" cy="256.3" r="3.5" style="stroke:var(--series-2)"/><circle class="point-dot" cx="460.4" cy="256.4" r="3.5" style="stroke:var(--series-2)"/><circle class="point-dot" cx="559.6" cy="242.8" r="3.5" style="stroke:var(--series-2)"/><circle class="point-dot" cx="658.7" cy="241.9" r="3.5" style="stroke:var(--series-2)"/><circle class="point-dot" cx="757.8" cy="234.3" r="3.5" style="stroke:var(--series-2)"/><circle class="point-dot" cx="856.9" cy="230.3" r="3.5" style="stroke:var(--series-2)"/><circle class="point-dot" cx="956.0" cy="221.2" r="3.5" style="stroke:var(--series-2)"/><text class="dlabel" x="966.0" y="225.2" style="fill:var(--series-2)">Billed</text><rect class="hit" x="64.0" y="24" width="99.1" height="250" data-tip='{&quot;title&quot;: &quot;February 2026&quot;, &quot;rows&quot;: [[&quot;Bookings&quot;, &quot;$99,000&quot;, &quot;--series-1&quot;], [&quot;Billed&quot;, &quot;$9,630&quot;, &quot;--series-2&quot;]]}' data-x="64.0"/><rect class="hit" x="113.6" y="24" width="99.1" height="250" data-tip='{&quot;title&quot;: &quot;March 2026&quot;, &quot;rows&quot;: [[&quot;Bookings&quot;, &quot;$144,500&quot;, &quot;--series-1&quot;], [&quot;Billed&quot;, &quot;$22,801&quot;, &quot;--series-2&quot;]]}' data-x="163.1"/><rect class="hit" x="212.7" y="24" width="99.1" height="250" data-tip='{&quot;title&quot;: &quot;April 2026&quot;, &quot;rows&quot;: [[&quot;Bookings&quot;, &quot;$427,500&quot;, &quot;--series-1&quot;], [&quot;Billed&quot;, &quot;$58,850&quot;, &quot;--series-2&quot;]]}' data-x="262.2"/><rect class="hit" x="311.8" y="24" width="99.1" height="250" data-tip='{&quot;title&quot;: &quot;May 2026&quot;, &quot;rows&quot;: [[&quot;Bookings&quot;, &quot;$120,500&quot;, &quot;--series-1&quot;], [&quot;Billed&quot;, &quot;$70,909&quot;, &quot;--series-2&quot;]]}' data-x="361.3"/><rect class="hit" x="410.9" y="24" width="99.1" height="250" data-tip='{&quot;title&quot;: &quot;June 2026&quot;, &quot;rows&quot;: [[&quot;Bookings&quot;, &quot;$54,000&quot;, &quot;--series-1&quot;], [&quot;Billed&quot;, &quot;$70,369&quot;, &quot;--series-2&quot;]]}' data-x="460.4"/><rect class="hit" x="510.0" y="24" width="99.1" height="250" data-tip='{&quot;title&quot;: &quot;July 2026&quot;, &quot;rows&quot;: [[&quot;Bookings&quot;, &quot;$521,000&quot;, &quot;--series-1&quot;], [&quot;Billed&quot;, &quot;$124,671&quot;, &quot;--series-2&quot;]]}' data-x="559.6"/><rect class="hit" x="609.1" y="24" width="99.1" height="250" data-tip='{&quot;title&quot;: &quot;August 2026&quot;, &quot;rows&quot;: [[&quot;Bookings&quot;, &quot;$102,000&quot;, &quot;--series-1&quot;], [&quot;Billed&quot;, &quot;$128,212&quot;, &quot;--series-2&quot;]]}' data-x="658.7"/><rect class="hit" x="708.2" y="24" width="99.1" height="250" data-tip='{&quot;title&quot;: &quot;September 2026&quot;, &quot;rows&quot;: [[&quot;Bookings&quot;, &quot;$331,000&quot;, &quot;--series-1&quot;], [&quot;Billed&quot;, &quot;$158,800&quot;, &quot;--series-2&quot;]]}' data-x="757.8"/><rect class="hit" x="807.3" y="24" width="99.1" height="250" data-tip='{&quot;title&quot;: &quot;October 2026&quot;, &quot;rows&quot;: [[&quot;Bookings&quot;, &quot;$185,500&quot;, &quot;--series-1&quot;], [&quot;Billed&quot;, &quot;$174,981&quot;, &quot;--series-2&quot;]]}' data-x="856.9"/><rect class="hit" x="906.4" y="24" width="99.1" height="250" data-tip='{&quot;title&quot;: &quot;November 2026&quot;, &quot;rows&quot;: [[&quot;Bookings&quot;, &quot;$819,000&quot;, &quot;--series-1&quot;], [&quot;Billed&quot;, &quot;$211,173&quot;, &quot;--series-2&quot;]]}' data-x="956.0"/><line class="crosshair" x1="0" x2="0" y1="24" y2="274"/></svg>
+    <details>
+      <summary>Show monthly reconciliation table</summary>
+      <div class="table-wrap"><table><thead><tr><th class="">Month</th><th class="num">Bookings</th><th class="num">Billed revenue</th></tr></thead><tbody><tr><td class="">February 2026</td><td class="num">$99,000</td><td class="num">$9,630</td></tr><tr><td class="">March 2026</td><td class="num">$144,500</td><td class="num">$22,801</td></tr><tr><td class="">April 2026</td><td class="num">$427,500</td><td class="num">$58,850</td></tr><tr><td class="">May 2026</td><td class="num">$120,500</td><td class="num">$70,909</td></tr><tr><td class="">June 2026</td><td class="num">$54,000</td><td class="num">$70,369</td></tr><tr><td class="">July 2026</td><td class="num">$521,000</td><td class="num">$124,671</td></tr><tr><td class="">August 2026</td><td class="num">$102,000</td><td class="num">$128,212</td></tr><tr><td class="">September 2026</td><td class="num">$331,000</td><td class="num">$158,800</td></tr><tr><td class="">October 2026</td><td class="num">$185,500</td><td class="num">$174,981</td></tr><tr><td class="">November 2026</td><td class="num">$819,000</td><td class="num">$211,173</td></tr></tbody></table></div>
+    </details>
+  </section>
+
+  <div class="grid2">
+    <section class="card">
+      <div class="card-header">
+        <div class="card-title-group">
+          <h2>Open pipeline by stage</h2>
+          <p>Deal value still open, in funnel order.</p>
+        </div>
+      </div>
+      <svg viewBox="0 0 520 176" class="chart chart-hbar" role="img"><text class="axis-label" x="168" y="18.0" text-anchor="end">Appointment scheduled</text><rect class="bar-track" x="180" y="4" width="260" height="20" rx="6" ry="6"/><rect class="bar-fill" x="180" y="4" width="22.1" height="20" rx="6" ry="6" style="fill:var(--series-1)"/><text class="bar-value" x="212.1" y="18.0">$92K</text><text class="bar-detail" x="516" y="18.0" text-anchor="end">4 deals</text><rect class="hit" x="0" y="-3.0" width="520" height="34" data-tip='{&quot;title&quot;: &quot;Appointment scheduled&quot;, &quot;rows&quot;: [[&quot;Value&quot;, &quot;$92,000&quot;, &quot;--series-1&quot;], [&quot;Detail&quot;, &quot;4 deals&quot;, &quot;&quot;]]}'/><text class="axis-label" x="168" y="52.0" text-anchor="end">Qualified to buy</text><rect class="bar-track" x="180" y="38" width="260" height="20" rx="6" ry="6"/><rect class="bar-fill" x="180" y="38" width="260.0" height="20" rx="6" ry="6" style="fill:var(--series-1)"/><text class="bar-value" x="450.0" y="52.0">$1.08M</text><text class="bar-detail" x="516" y="52.0" text-anchor="end">17 deals</text><rect class="hit" x="0" y="31.0" width="520" height="34" data-tip='{&quot;title&quot;: &quot;Qualified to buy&quot;, &quot;rows&quot;: [[&quot;Value&quot;, &quot;$1,083,500&quot;, &quot;--series-1&quot;], [&quot;Detail&quot;, &quot;17 deals&quot;, &quot;&quot;]]}'/><text class="axis-label" x="168" y="86.0" text-anchor="end">Presentation scheduled</text><rect class="bar-track" x="180" y="72" width="260" height="20" rx="6" ry="6"/><rect class="bar-fill" x="180" y="72" width="116.3" height="20" rx="6" ry="6" style="fill:var(--series-1)"/><text class="bar-value" x="306.3" y="86.0">$484K</text><text class="bar-detail" x="516" y="86.0" text-anchor="end">4 deals</text><rect class="hit" x="0" y="65.0" width="520" height="34" data-tip='{&quot;title&quot;: &quot;Presentation scheduled&quot;, &quot;rows&quot;: [[&quot;Value&quot;, &quot;$484,500&quot;, &quot;--series-1&quot;], [&quot;Detail&quot;, &quot;4 deals&quot;, &quot;&quot;]]}'/><text class="axis-label" x="168" y="120.0" text-anchor="end">Decision maker bought in</text><rect class="bar-track" x="180" y="106" width="260" height="20" rx="6" ry="6"/><rect class="bar-fill" x="180" y="106" width="52.4" height="20" rx="6" ry="6" style="fill:var(--series-1)"/><text class="bar-value" x="242.4" y="120.0">$218K</text><text class="bar-detail" x="516" y="120.0" text-anchor="end">5 deals</text><rect class="hit" x="0" y="99.0" width="520" height="34" data-tip='{&quot;title&quot;: &quot;Decision maker bought in&quot;, &quot;rows&quot;: [[&quot;Value&quot;, &quot;$218,500&quot;, &quot;--series-1&quot;], [&quot;Detail&quot;, &quot;5 deals&quot;, &quot;&quot;]]}'/><text class="axis-label" x="168" y="154.0" text-anchor="end">Contract sent</text><rect class="bar-track" x="180" y="140" width="260" height="20" rx="6" ry="6"/><rect class="bar-fill" x="180" y="140" width="80.7" height="20" rx="6" ry="6" style="fill:var(--series-1)"/><text class="bar-value" x="270.7" y="154.0">$336K</text><text class="bar-detail" x="516" y="154.0" text-anchor="end">5 deals</text><rect class="hit" x="0" y="133.0" width="520" height="34" data-tip='{&quot;title&quot;: &quot;Contract sent&quot;, &quot;rows&quot;: [[&quot;Value&quot;, &quot;$336,500&quot;, &quot;--series-1&quot;], [&quot;Detail&quot;, &quot;5 deals&quot;, &quot;&quot;]]}'/></svg>
+    </section>
+    <section class="card">
+      <div class="card-header">
+        <div class="card-title-group">
+          <h2>Lead funnel (this run)</h2>
+          <p>How far the processed leads progressed through qualification.</p>
+        </div>
+      </div>
+      <svg viewBox="0 0 520 176" class="chart chart-funnel" role="img"><text class="axis-label" x="148" y="18.0" text-anchor="end">Leads processed</text><rect class="bar-track" x="160" y="4" width="275" height="20" rx="6" ry="6"/><rect class="bar-fill" x="160" y="4" width="275.0" height="20" rx="6" ry="6" style="fill:var(--series-1)"/><text class="bar-value" x="443.0" y="18.0">259</text><text class="bar-detail" x="516" y="18.0" text-anchor="end">100%</text><rect class="hit" x="0" y="-3.0" width="520" height="34" data-tip='{&quot;title&quot;: &quot;Step 1: Leads processed&quot;, &quot;rows&quot;: [[&quot;Volume&quot;, &quot;259 leads&quot;, &quot;--series-1&quot;], [&quot;Funnel share&quot;, &quot;100.0% of top&quot;, &quot;&quot;]]}'/><text class="axis-label" x="148" y="52.0" text-anchor="end">MQL (tier A or B)</text><rect class="bar-track" x="160" y="38" width="275" height="20" rx="6" ry="6"/><rect class="bar-fill" x="160" y="38" width="185.8" height="20" rx="6" ry="6" style="fill:var(--series-1)"/><text class="bar-value" x="353.8" y="52.0">175</text><text class="bar-detail" x="516" y="52.0" text-anchor="end">67.6%</text><rect class="hit" x="0" y="31.0" width="520" height="34" data-tip='{&quot;title&quot;: &quot;Step 2: MQL (tier A or B)&quot;, &quot;rows&quot;: [[&quot;Volume&quot;, &quot;175 leads&quot;, &quot;--series-1&quot;], [&quot;Funnel share&quot;, &quot;67.6% of top&quot;, &quot;&quot;], [&quot;Prior step conversion&quot;, &quot;67.6%&quot;, &quot;&quot;]]}'/><text class="axis-label" x="148" y="86.0" text-anchor="end">SQL (tier A)</text><rect class="bar-track" x="160" y="72" width="275" height="20" rx="6" ry="6"/><rect class="bar-fill" x="160" y="72" width="46.7" height="20" rx="6" ry="6" style="fill:var(--accent)"/><text class="bar-value" x="214.7" y="86.0">44</text><text class="bar-detail" x="516" y="86.0" text-anchor="end">25.1%</text><rect class="hit" x="0" y="65.0" width="520" height="34" data-tip='{&quot;title&quot;: &quot;Step 3: SQL (tier A)&quot;, &quot;rows&quot;: [[&quot;Volume&quot;, &quot;44 leads&quot;, &quot;--accent&quot;], [&quot;Funnel share&quot;, &quot;17.0% of top&quot;, &quot;&quot;], [&quot;Prior step conversion&quot;, &quot;25.1%&quot;, &quot;&quot;]]}'/><text class="axis-label" x="148" y="120.0" text-anchor="end">Deal opened</text><rect class="bar-track" x="160" y="106" width="275" height="20" rx="6" ry="6"/><rect class="bar-fill" x="160" y="106" width="15.9" height="20" rx="6" ry="6" style="fill:var(--accent)"/><text class="bar-value" x="183.9" y="120.0">15</text><text class="bar-detail" x="516" y="120.0" text-anchor="end">34.1%</text><rect class="hit" x="0" y="99.0" width="520" height="34" data-tip='{&quot;title&quot;: &quot;Step 4: Deal opened&quot;, &quot;rows&quot;: [[&quot;Volume&quot;, &quot;15 leads&quot;, &quot;--accent&quot;], [&quot;Funnel share&quot;, &quot;5.8% of top&quot;, &quot;&quot;], [&quot;Prior step conversion&quot;, &quot;34.1%&quot;, &quot;&quot;]]}'/><text class="axis-label" x="148" y="154.0" text-anchor="end">Closed won</text><rect class="bar-track" x="160" y="140" width="275" height="20" rx="6" ry="6"/><rect class="bar-fill" x="160" y="140" width="4.0" height="20" rx="6" ry="6" style="fill:var(--success)"/><text class="bar-value" x="172.0" y="154.0">3</text><text class="bar-detail" x="516" y="154.0" text-anchor="end">20.0%</text><rect class="hit" x="0" y="133.0" width="520" height="34" data-tip='{&quot;title&quot;: &quot;Step 5: Closed won&quot;, &quot;rows&quot;: [[&quot;Volume&quot;, &quot;3 leads&quot;, &quot;--success&quot;], [&quot;Funnel share&quot;, &quot;1.2% of top&quot;, &quot;&quot;], [&quot;Prior step conversion&quot;, &quot;20.0%&quot;, &quot;&quot;]]}'/></svg>
+    </section>
+  </div>
+
+  <div class="grid2">
+    <section class="card">
+      <div class="card-header">
+        <div class="card-title-group">
+          <h2>Outbound A/B test</h2>
+          <p>Tier-B leads split by email hash. z = 1.973, p = 0.0485.</p>
+        </div>
+        <span class="badge badge-success">Statistically Significant (p < 0.05)</span>
+      </div>
+      <div class="ab-split-grid">
+        <div class="ab-card">
+          <div class="ab-header"><span class="ab-title">Variant A · Pain-Led</span></div>
+          <div class="ab-rate">6.3%</div>
+          <div class="ab-metrics"><span>4/63 replies</span><span>·</span><span>3 meetings</span></div>
+        </div>
+        <div class="ab-card ab-card-winner">
+          <div class="ab-header"><span class="ab-title">Variant B · Signal-Personalized</span><span class="badge badge-success">Top</span></div>
+          <div class="ab-rate">17.6%</div>
+          <div class="ab-metrics"><span>12/68 replies</span><span>·</span><span>2 meetings</span></div>
+        </div>
+      </div>
+      <div class="table-wrap"><table><thead><tr><th class="">Variant</th><th class="">Copy Style</th><th class="num">Sent</th><th class="num">Replies</th><th class="num">Reply rate</th><th class="num">Meetings</th><th class="num">Meeting rate</th></tr></thead><tbody><tr><td class="">A</td><td class="">Generic pain-led</td><td class="num">63</td><td class="num">4</td><td class="num">6.3%</td><td class="num">3</td><td class="num">4.8%</td></tr><tr><td class="">B</td><td class="">Signal-personalized</td><td class="num">68</td><td class="num">12</td><td class="num">17.6%</td><td class="num">2</td><td class="num">2.9%</td></tr></tbody></table></div>
+      <div class="verdict-box verdict-win">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--success)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:1px">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+        </svg>
+        <div>Variant B wins: The lift is statistically significant (p &lt; 0.05). Recommendation: Scale variant B (signal-personalized copy) across 100% of outbound volume.</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <div class="card-title-group">
+          <h2>Data quality (latest run)</h2>
+          <p>Automated hygiene fixes applied prior to CRM routing.</p>
+        </div>
+        <span class="badge badge-success">98.0% Clean Rate</span>
+      </div>
+      <div class="hygiene-summary">
+        <div class="hygiene-tile"><div class="hygiene-tile-val">298</div><div class="hygiene-tile-lbl">Ingested</div></div>
+        <div class="hygiene-tile"><div class="hygiene-tile-val">6</div><div class="hygiene-tile-lbl">Dropped</div></div>
+        <div class="hygiene-tile"><div class="hygiene-tile-val">33</div><div class="hygiene-tile-lbl">Merged</div></div>
+        <div class="hygiene-tile"><div class="hygiene-tile-val">259</div><div class="hygiene-tile-lbl">Enriched</div></div>
+      </div>
+      <div class="table-wrap"><table><thead><tr><th class="">Validation Check</th><th class="num">Records</th></tr></thead><tbody><tr><td class="">Raw records ingested</td><td class="num">298</td></tr><tr><td class="">Invalid emails dropped</td><td class="num">6</td></tr><tr><td class="">Duplicates merged</td><td class="num">33</td></tr><tr><td class="">Missing fields before cleanup</td><td class="num">96</td></tr><tr><td class="">Missing fields after cleanup</td><td class="num">8</td></tr><tr><td class="">Records enriched (Apollo)</td><td class="num">259</td></tr></tbody></table></div>
+    </section>
+  </div>
+
+  <section class="card">
+    <div class="card-header">
+      <div class="card-title-group">
+        <h2>Owner scorecard</h2>
+        <p>Pipeline generation and closed-won quota performance by sales rep.</p>
+      </div>
+    </div>
+    <div class="table-wrap"><table><thead><tr><th class="">Owner</th><th class="num">Open Deals</th><th class="num">Open Pipeline</th><th class="num">Won Deals</th><th class="num">Bookings</th><th class="">Win Rate</th></tr></thead><tbody><tr><td class=""><div class="owner-cell"><div class="avatar">D</div><div class="owner-info"><span class="owner-name">Diego</span><span class="owner-email">diego@example.com</span></div></div></td><td class="num">11</td><td class="num">$490,500</td><td class="num">17</td><td class="num">$1,241,000</td><td class=""><div class="win-rate-cell"><div class="win-track"><div class="win-fill" style="width:85.0%; background:var(--success);"></div></div><span class="win-val">85.0%</span></div></td></tr><tr><td class=""><div class="owner-cell"><div class="avatar">P</div><div class="owner-info"><span class="owner-name">Priya</span><span class="owner-email">priya@example.com</span></div></div></td><td class="num">12</td><td class="num">$1,061,500</td><td class="num">8</td><td class="num">$863,500</td><td class=""><div class="win-rate-cell"><div class="win-track"><div class="win-fill" style="width:57.1%; background:var(--series-1);"></div></div><span class="win-val">57.1%</span></div></td></tr><tr><td class=""><div class="owner-cell"><div class="avatar">M</div><div class="owner-info"><span class="owner-name">Maya</span><span class="owner-email">maya@example.com</span></div></div></td><td class="num">12</td><td class="num">$663,000</td><td class="num">11</td><td class="num">$699,500</td><td class=""><div class="win-rate-cell"><div class="win-track"><div class="win-fill" style="width:68.8%; background:var(--success);"></div></div><span class="win-val">68.8%</span></div></td></tr></tbody></table></div>
+  </section>
+
+  <section class="card">
+    <div class="card-header">
+      <div class="card-title-group">
+        <h2>Top-scored leads</h2>
+        <p>Highest-scoring accounts with transparent ICP qualification breakdown.</p>
+      </div>
+    </div>
+    <div class="table-wrap"><table><thead><tr><th class="">Company</th><th class="">Contact</th><th class="num">Score</th><th class="">Tier</th><th class="">Routed To</th><th class="">Score Breakdown (Why)</th></tr></thead><tbody><tr><td class=""><div class="co-cell"><div class="avatar avatar-sm">CA</div><span>Care Ledger</span></div></td><td class=""><div class="contact-cell"><b>Noah Walsh</b><span>Head of Partnerships</span></div></td><td class="num"><span class="score-pill"><b>98</b>/100</span></td><td class=""><span class="badge badge-tier-a"><span class="badge-dot"></span>Tier A</span></td><td class=""><span class="route-pill">ae_west <small>(tier_a_west)</small></span></td><td class=""><div class="chips-wrap"><span class="chip chip-industry"><b>+30</b> RCM</span><span class="chip chip-size"><b>+20</b> 60 employees</span><span class="chip chip-signal"><b>+15</b> eligibility checks</span><span class="chip chip-signal"><b>+10</b> legacy clearinghouse</span><span class="chip chip-signal"><b>+15</b> claims processing</span><span class="chip chip-seniority"><b>+8</b> VP</span></div></td></tr><tr><td class=""><div class="co-cell"><div class="avatar avatar-sm">CA</div><span>Care Billing</span></div></td><td class=""><div class="contact-cell"><b>Theo Silva</b><span>Co-Founder &amp; CTO</span></div></td><td class="num"><span class="score-pill"><b>97</b>/100</span></td><td class=""><span class="badge badge-tier-a"><span class="badge-dot"></span>Tier A</span></td><td class=""><span class="route-pill">ae_west <small>(tier_a_west)</small></span></td><td class=""><div class="chips-wrap"><span class="chip chip-industry"><b>+30</b> RCM</span><span class="chip chip-size"><b>+15</b> 900 employees</span><span class="chip chip-signal"><b>+15</b> claims processing</span><span class="chip chip-signal"><b>+15</b> eligibility checks</span><span class="chip chip-signal"><b>+12</b> x12 edi</span><span class="chip chip-seniority"><b>+10</b> C_Suite</span></div></td></tr><tr><td class=""><div class="co-cell"><div class="avatar avatar-sm">KI</div><span>Kindred Path</span></div></td><td class=""><div class="contact-cell"><b>Ethan Silva</b><span>Co-Founder &amp; CTO</span></div></td><td class="num"><span class="score-pill"><b>85</b>/100</span></td><td class=""><span class="badge badge-tier-a"><span class="badge-dot"></span>Tier A</span></td><td class=""><span class="route-pill">ae_ent <small>(enterprise)</small></span></td><td class=""><div class="chips-wrap"><span class="chip chip-industry"><b>+30</b> RCM</span><span class="chip chip-size"><b>+8</b> 1800 employees</span><span class="chip chip-signal"><b>+12</b> x12 edi</span><span class="chip chip-signal"><b>+10</b> legacy clearinghouse</span><span class="chip chip-signal"><b>+15</b> claims processing</span><span class="chip chip-seniority"><b>+10</b> C_Suite</span></div></td></tr><tr><td class=""><div class="co-cell"><div class="avatar avatar-sm">SP</div><span>Sparrow Ortho</span></div></td><td class=""><div class="contact-cell"><b>Hana Larsen</b><span>COO</span></div></td><td class="num"><span class="score-pill"><b>85</b>/100</span></td><td class=""><span class="badge badge-tier-a"><span class="badge-dot"></span>Tier A</span></td><td class=""><span class="route-pill">ae_east <small>(tier_a_east)</small></span></td><td class=""><div class="chips-wrap"><span class="chip chip-industry"><b>+25</b> practice management</span><span class="chip chip-size"><b>+15</b> 18 employees</span><span class="chip chip-signal"><b>+12</b> x12 edi</span><span class="chip chip-signal"><b>+8</b> hiring rcm engineer</span><span class="chip chip-signal"><b>+15</b> claims processing</span><span class="chip chip-seniority"><b>+10</b> C_Suite</span></div></td></tr><tr><td class=""><div class="co-cell"><div class="avatar avatar-sm">CE</div><span>Cedar Ledger</span></div></td><td class=""><div class="contact-cell"><b>Aisha Mensah</b><span>Director of RCM Operations</span></div></td><td class="num"><span class="score-pill"><b>78</b>/100</span></td><td class=""><span class="badge badge-tier-a"><span class="badge-dot"></span>Tier A</span></td><td class=""><span class="route-pill">ae_west <small>(tier_a_west)</small></span></td><td class=""><div class="chips-wrap"><span class="chip chip-industry"><b>+25</b> practice management</span><span class="chip chip-size"><b>+20</b> 60 employees</span><span class="chip chip-signal"><b>+15</b> claims processing</span><span class="chip chip-signal"><b>+8</b> hiring rcm engineer</span><span class="chip chip-seniority"><b>+10</b> C_Suite</span></div></td></tr><tr><td class=""><div class="co-cell"><div class="avatar avatar-sm">GR</div><span>Granite Health</span></div></td><td class=""><div class="contact-cell"><b>Chloe Mensah</b><span>CEO</span></div></td><td class="num"><span class="score-pill"><b>78</b>/100</span></td><td class=""><span class="badge badge-tier-a"><span class="badge-dot"></span>Tier A</span></td><td class=""><span class="route-pill">ae_ent <small>(enterprise)</small></span></td><td class=""><div class="chips-wrap"><span class="chip chip-industry"><b>+25</b> practice management</span><span class="chip chip-size"><b>+8</b> 1800 employees</span><span class="chip chip-signal"><b>+12</b> x12 edi</span><span class="chip chip-signal"><b>+8</b> hiring rcm engineer</span><span class="chip chip-signal"><b>+15</b> claims processing</span><span class="chip chip-seniority"><b>+10</b> C_Suite</span></div></td></tr><tr><td class=""><div class="co-cell"><div class="avatar avatar-sm">KI</div><span>Kindred Rx</span></div></td><td class=""><div class="contact-cell"><b>Ava Kim</b><span>Director of Product</span></div></td><td class="num"><span class="score-pill"><b>77</b>/100</span></td><td class=""><span class="badge badge-tier-a"><span class="badge-dot"></span>Tier A</span></td><td class=""><span class="route-pill">ae_west <small>(tier_a_west)</small></span></td><td class=""><div class="chips-wrap"><span class="chip chip-industry"><b>+30</b> RCM</span><span class="chip chip-size"><b>+15</b> 900 employees</span><span class="chip chip-signal"><b>+10</b> legacy clearinghouse</span><span class="chip chip-signal"><b>+12</b> x12 edi</span><span class="chip chip-seniority"><b>+10</b> C_Suite</span></div></td></tr><tr><td class=""><div class="co-cell"><div class="avatar avatar-sm">AT</div><span>Atlas Clinic</span></div></td><td class=""><div class="contact-cell"><b>Mia Novak</b><span>Co-Founder &amp; CTO</span></div></td><td class="num"><span class="score-pill"><b>73</b>/100</span></td><td class=""><span class="badge badge-tier-a"><span class="badge-dot"></span>Tier A</span></td><td class=""><span class="route-pill">ae_ent <small>(enterprise)</small></span></td><td class=""><div class="chips-wrap"><span class="chip chip-industry"><b>+25</b> dental software</span><span class="chip chip-size"><b>+8</b> 1800 employees</span><span class="chip chip-signal"><b>+15</b> claims processing</span><span class="chip chip-signal"><b>+15</b> eligibility checks</span><span class="chip chip-seniority"><b>+10</b> C_Suite</span></div></td></tr><tr><td class=""><div class="co-cell"><div class="avatar avatar-sm">CL</div><span>Clear Flow</span></div></td><td class=""><div class="contact-cell"><b>Hana </b><span>CEO</span></div></td><td class="num"><span class="score-pill"><b>71</b>/100</span></td><td class=""><span class="badge badge-tier-a"><span class="badge-dot"></span>Tier A</span></td><td class=""><span class="route-pill">ae_west <small>(tier_a_west)</small></span></td><td class=""><div class="chips-wrap"><span class="chip chip-industry"><b>+25</b> telehealth</span><span class="chip chip-size"><b>+15</b> 18 employees</span><span class="chip chip-signal"><b>+15</b> eligibility checks</span><span class="chip chip-signal"><b>+6</b> raised funding</span><span class="chip chip-seniority"><b>+10</b> C_Suite</span></div></td></tr><tr><td class=""><div class="co-cell"><div class="avatar avatar-sm">NI</div><span>Nimbus Scribe</span></div></td><td class=""><div class="contact-cell"><b>Leila Silva</b><span>CEO</span></div></td><td class="num"><span class="score-pill"><b>71</b>/100</span></td><td class=""><span class="badge badge-tier-a"><span class="badge-dot"></span>Tier A</span></td><td class=""><span class="route-pill">ae_west <small>(tier_a_west)</small></span></td><td class=""><div class="chips-wrap"><span class="chip chip-industry"><b>+25</b> digital health</span><span class="chip chip-size"><b>+15</b> 35 employees</span><span class="chip chip-signal"><b>+6</b> raised funding</span><span class="chip chip-signal"><b>+15</b> eligibility checks</span><span class="chip chip-seniority"><b>+10</b> C_Suite</span></div></td></tr><tr><td class=""><div class="co-cell"><div class="avatar avatar-sm">EV</div><span>Evergreen Path</span></div></td><td class=""><div class="contact-cell"><b>Chloe Quinn</b><span>Director of RCM Operations</span></div></td><td class="num"><span class="score-pill"><b>70</b>/100</span></td><td class=""><span class="badge badge-tier-a"><span class="badge-dot"></span>Tier A</span></td><td class=""><span class="route-pill">ae_east <small>(tier_a_east)</small></span></td><td class=""><div class="chips-wrap"><span class="chip chip-industry"><b>+30</b> RCM</span><span class="chip chip-size"><b>+15</b> 240 employees</span><span class="chip chip-signal"><b>+15</b> claims processing</span><span class="chip chip-seniority"><b>+10</b> C_Suite</span></div></td></tr><tr><td class=""><div class="co-cell"><div class="avatar avatar-sm">JU</div><span>Juniper Flow</span></div></td><td class=""><div class="contact-cell"><b>Mateo Walsh</b><span>COO</span></div></td><td class="num"><span class="score-pill"><b>70</b>/100</span></td><td class=""><span class="badge badge-tier-a"><span class="badge-dot"></span>Tier A</span></td><td class=""><span class="route-pill">ae_west <small>(tier_a_west)</small></span></td><td class=""><div class="chips-wrap"><span class="chip chip-industry"><b>+25</b> dental software</span><span class="chip chip-size"><b>+20</b> 120 employees</span><span class="chip chip-signal"><b>+15</b> eligibility checks</span><span class="chip chip-seniority"><b>+10</b> C_Suite</span></div></td></tr></tbody></table></div>
+  </section>
+
+  <footer>
+    <div>Revenue Engine · Fully offline, zero CDN dependencies · Pure SVG analytics</div>
+    <div>SQLite Warehouse · Redshift-compatible models</div>
+  </footer>
+</main>
+
+<div id="tip" role="tooltip"></div>
+
+<script>
+(function () {
+  // --- Tooltips ---
+  var tip = document.getElementById('tip');
+  document.querySelectorAll('.hit').forEach(function (el) {
+    var svg = el.ownerSVGElement, cross = svg ? svg.querySelector('.crosshair') : null;
+    el.addEventListener('mousemove', function (e) {
+      var d; try { d = JSON.parse(el.getAttribute('data-tip')); } catch (_) { return; }
+      tip.innerHTML = '<b>' + d.title + '</b>' + d.rows.map(function (r) {
+        return '<div class="r"><span>' + (r[2] ? '<i class="sw" style="background:var(' + r[2] + ')"></i>' : '') +
+               r[0] + '</span><span>' + r[1] + '</span></div>';
+      }).join('');
+      tip.style.display = 'block';
+      var x = Math.min(e.clientX + 14, window.innerWidth - tip.offsetWidth - 12);
+      tip.style.left = x + 'px';
+      tip.style.top = (e.clientY + 14) + 'px';
+      if (cross && el.dataset.x) {
+        cross.setAttribute('x1', el.dataset.x);
+        cross.setAttribute('x2', el.dataset.x);
+        cross.classList.add('on');
+      }
+    });
+    el.addEventListener('mouseleave', function () {
+      tip.style.display = 'none';
+      if (cross) cross.classList.remove('on');
+    });
+  });
+
+  // --- Theme Toggle ---
+  var btn = document.getElementById('theme-toggle');
+  var label = document.getElementById('theme-label');
+  function currentTheme() {
+    return document.documentElement.getAttribute('data-theme') ||
+      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  }
+  function applyTheme(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    localStorage.setItem('revenue_theme', t);
+    if (label) label.textContent = t === 'dark' ? 'Light' : 'Dark';
+  }
+  var saved = localStorage.getItem('revenue_theme');
+  if (saved) {
+    applyTheme(saved);
+  } else {
+    applyTheme(currentTheme());
+  }
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = currentTheme() === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
+    });
+  }
+})();
+</script>
+</body>
+</html>

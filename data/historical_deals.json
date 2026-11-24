@@ -1,0 +1,702 @@
+[
+  {
+    "id": "hist_0000",
+    "name": "Lumen Bridge - New Business",
+    "domain": "lumenbridge.example",
+    "stage": "decisionmakerboughtin",
+    "amount": 16500,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-09-16T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0001",
+    "name": "Care Rx - New Business",
+    "domain": "carerx.example",
+    "stage": "closedwon",
+    "amount": 108500,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-07-12T00:00:00+00:00",
+    "closed_at": "2026-09-17T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0002",
+    "name": "Juniper Therapy - New Business",
+    "domain": "junipertherapy.example",
+    "stage": "closedwon",
+    "amount": 238000,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-03-30T00:00:00+00:00",
+    "closed_at": "2026-04-13T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0003",
+    "name": "Evergreen Chart - New Business",
+    "domain": "evergreenchart.example",
+    "stage": "appointmentscheduled",
+    "amount": 13500,
+    "owner_email": "priya@example.com",
+    "created_at": "2025-12-24T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0004",
+    "name": "Pulse Scribe - New Business",
+    "domain": "pulsescribe.example",
+    "stage": "closedwon",
+    "amount": 202500,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-05-15T00:00:00+00:00",
+    "closed_at": "2026-07-04T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0005",
+    "name": "Granite Claims - New Business",
+    "domain": "graniteclaims.example",
+    "stage": "closedlost",
+    "amount": 9500,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-09-18T00:00:00+00:00",
+    "closed_at": "2026-11-06T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0006",
+    "name": "Pulse Rx - New Business",
+    "domain": "pulserx.example",
+    "stage": "closedwon",
+    "amount": 85500,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-04-01T00:00:00+00:00",
+    "closed_at": "2026-05-13T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0007",
+    "name": "Willow Health - New Business",
+    "domain": "willowhealth.example",
+    "stage": "contractsent",
+    "amount": 109000,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-09-04T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0008",
+    "name": "Meridian Dental - New Business",
+    "domain": "meridiandental.example",
+    "stage": "qualifiedtobuy",
+    "amount": 211500,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-04-06T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0009",
+    "name": "Halcyon Ortho - New Business",
+    "domain": "halcyonortho.example",
+    "stage": "appointmentscheduled",
+    "amount": 37500,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-01-23T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0010",
+    "name": "Halcyon Bridge - New Business",
+    "domain": "halcyonbridge.example",
+    "stage": "decisionmakerboughtin",
+    "amount": 69000,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-02-10T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0011",
+    "name": "Tandem Therapy - New Business",
+    "domain": "tandemtherapy.example",
+    "stage": "closedwon",
+    "amount": 16500,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-08-05T00:00:00+00:00",
+    "closed_at": "2026-09-18T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0012",
+    "name": "Evergreen Clinic - New Business",
+    "domain": "evergreenclinic.example",
+    "stage": "closedlost",
+    "amount": 123000,
+    "owner_email": "priya@example.com",
+    "created_at": "2025-12-31T00:00:00+00:00",
+    "closed_at": "2026-01-21T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0013",
+    "name": "Meridian Flow - New Business",
+    "domain": "meridianflow.example",
+    "stage": "contractsent",
+    "amount": 35500,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-08-23T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0014",
+    "name": "North Claims - New Business",
+    "domain": "northclaims.example",
+    "stage": "presentationscheduled",
+    "amount": 140000,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-01-16T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0015",
+    "name": "Atlas Chart - New Business",
+    "domain": "atlaschart.example",
+    "stage": "closedwon",
+    "amount": 14500,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-04-27T00:00:00+00:00",
+    "closed_at": "2026-06-28T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0016",
+    "name": "Vital Care - New Business",
+    "domain": "vitalcare.example",
+    "stage": "closedlost",
+    "amount": 167000,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-01-23T00:00:00+00:00",
+    "closed_at": "2026-02-08T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0017",
+    "name": "Summit Ortho - New Business",
+    "domain": "summitortho.example",
+    "stage": "closedlost",
+    "amount": 79000,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-06-29T00:00:00+00:00",
+    "closed_at": "2026-08-10T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0018",
+    "name": "Bright Claims - New Business",
+    "domain": "brightclaims.example",
+    "stage": "decisionmakerboughtin",
+    "amount": 90500,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-01-07T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0019",
+    "name": "Halcyon Rx - New Business",
+    "domain": "halcyonrx.example",
+    "stage": "closedwon",
+    "amount": 113000,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-09-24T00:00:00+00:00",
+    "closed_at": "2026-11-12T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0020",
+    "name": "Beacon Chart - New Business",
+    "domain": "beaconchart.example",
+    "stage": "closedwon",
+    "amount": 13000,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-08-19T00:00:00+00:00",
+    "closed_at": "2026-10-16T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0021",
+    "name": "Atlas Billing - New Business",
+    "domain": "atlasbilling.example",
+    "stage": "closedwon",
+    "amount": 12000,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-02-17T00:00:00+00:00",
+    "closed_at": "2026-04-25T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0022",
+    "name": "Tandem Rx - New Business",
+    "domain": "tandemrx.example",
+    "stage": "closedwon",
+    "amount": 100000,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-08-25T00:00:00+00:00",
+    "closed_at": "2026-09-18T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0023",
+    "name": "Cedar Scribe - New Business",
+    "domain": "cedarscribe.example",
+    "stage": "closedwon",
+    "amount": 168000,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-02-26T00:00:00+00:00",
+    "closed_at": "2026-04-10T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0024",
+    "name": "Halcyon Dental - New Business",
+    "domain": "halcyondental.example",
+    "stage": "closedwon",
+    "amount": 99000,
+    "owner_email": "diego@example.com",
+    "created_at": "2025-12-11T00:00:00+00:00",
+    "closed_at": "2026-02-13T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0025",
+    "name": "North Health - New Business",
+    "domain": "northhealth.example",
+    "stage": "closedlost",
+    "amount": 9500,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-05-06T00:00:00+00:00",
+    "closed_at": "2026-07-15T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0026",
+    "name": "Kindred Vision - New Business",
+    "domain": "kindredvision.example",
+    "stage": "closedwon",
+    "amount": 35000,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-03-13T00:00:00+00:00",
+    "closed_at": "2026-05-15T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0027",
+    "name": "Nimbus Path - New Business",
+    "domain": "nimbuspath.example",
+    "stage": "decisionmakerboughtin",
+    "amount": 34000,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-03-06T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0028",
+    "name": "North Ledger - New Business",
+    "domain": "northledger.example",
+    "stage": "closedwon",
+    "amount": 115500,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-09-27T00:00:00+00:00",
+    "closed_at": "2026-10-22T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0029",
+    "name": "Summit Dental - New Business",
+    "domain": "summitdental.example",
+    "stage": "closedwon",
+    "amount": 102000,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-08-08T00:00:00+00:00",
+    "closed_at": "2026-08-23T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0030",
+    "name": "Cedar Care - New Business",
+    "domain": "cedarcare.example",
+    "stage": "contractsent",
+    "amount": 14500,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-06-30T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0031",
+    "name": "Kindred Chart - New Business",
+    "domain": "kindredchart.example",
+    "stage": "contractsent",
+    "amount": 67500,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-09-21T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0032",
+    "name": "Pulse Ortho - New Business",
+    "domain": "pulseortho.example",
+    "stage": "closedwon",
+    "amount": 8000,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-08-23T00:00:00+00:00",
+    "closed_at": "2026-10-17T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0033",
+    "name": "Summit Chart - New Business",
+    "domain": "summitchart.example",
+    "stage": "closedwon",
+    "amount": 103500,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-10-18T00:00:00+00:00",
+    "closed_at": "2026-11-18T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0034",
+    "name": "Vital Health - New Business",
+    "domain": "vitalhealth.example",
+    "stage": "closedlost",
+    "amount": 68000,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-10-08T00:00:00+00:00",
+    "closed_at": "2026-11-17T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0035",
+    "name": "Meridian Ledger - New Business",
+    "domain": "meridianledger.example",
+    "stage": "closedlost",
+    "amount": 10500,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-04-10T00:00:00+00:00",
+    "closed_at": "2026-04-24T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0036",
+    "name": "Lumen Clinic - New Business",
+    "domain": "lumenclinic.example",
+    "stage": "appointmentscheduled",
+    "amount": 13000,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-05-22T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0037",
+    "name": "Pulse Claims - New Business",
+    "domain": "pulseclaims.example",
+    "stage": "qualifiedtobuy",
+    "amount": 14000,
+    "owner_email": "maya@example.com",
+    "created_at": "2025-12-21T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0038",
+    "name": "Lumen Scribe - New Business",
+    "domain": "lumenscribe.example",
+    "stage": "closedwon",
+    "amount": 9500,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-10-22T00:00:00+00:00",
+    "closed_at": "2026-11-20T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0039",
+    "name": "Juniper Bridge - New Business",
+    "domain": "juniperbridge.example",
+    "stage": "qualifiedtobuy",
+    "amount": 14000,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-01-29T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0040",
+    "name": "Willow Therapy - New Business",
+    "domain": "willowtherapy.example",
+    "stage": "closedlost",
+    "amount": 99000,
+    "owner_email": "diego@example.com",
+    "created_at": "2025-12-27T00:00:00+00:00",
+    "closed_at": "2026-02-18T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0041",
+    "name": "Willow Ledger - New Business",
+    "domain": "willowledger.example",
+    "stage": "presentationscheduled",
+    "amount": 44000,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-03-01T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0042",
+    "name": "Evergreen Scribe - New Business",
+    "domain": "evergreenscribe.example",
+    "stage": "closedlost",
+    "amount": 124500,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-01-23T00:00:00+00:00",
+    "closed_at": "2026-02-23T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0043",
+    "name": "Copper Vision - New Business",
+    "domain": "coppervision.example",
+    "stage": "closedwon",
+    "amount": 96000,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-02-06T00:00:00+00:00",
+    "closed_at": "2026-03-08T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0044",
+    "name": "Juniper Dental - New Business",
+    "domain": "juniperdental.example",
+    "stage": "closedwon",
+    "amount": 38500,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-08-10T00:00:00+00:00",
+    "closed_at": "2026-10-08T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0045",
+    "name": "Atlas Therapy - New Business",
+    "domain": "atlastherapy.example",
+    "stage": "closedwon",
+    "amount": 12000,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-04-15T00:00:00+00:00",
+    "closed_at": "2026-06-25T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0046",
+    "name": "Sparrow Rx - New Business",
+    "domain": "sparrowrx.example",
+    "stage": "closedlost",
+    "amount": 41000,
+    "owner_email": "maya@example.com",
+    "created_at": "2025-11-29T00:00:00+00:00",
+    "closed_at": "2025-12-29T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0047",
+    "name": "Kindred Health - New Business",
+    "domain": "kindredhealth.example",
+    "stage": "closedwon",
+    "amount": 107500,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-06-19T00:00:00+00:00",
+    "closed_at": "2026-07-25T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0048",
+    "name": "Halcyon Clinic - New Business",
+    "domain": "halcyonclinic.example",
+    "stage": "closedwon",
+    "amount": 123000,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-06-17T00:00:00+00:00",
+    "closed_at": "2026-07-20T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0049",
+    "name": "Cedar Vision - New Business",
+    "domain": "cedarvision.example",
+    "stage": "decisionmakerboughtin",
+    "amount": 8500,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-04-30T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0050",
+    "name": "Atlas Dental - New Business",
+    "domain": "atlasdental.example",
+    "stage": "presentationscheduled",
+    "amount": 234500,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-03-23T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0051",
+    "name": "Orbit Billing - New Business",
+    "domain": "orbitbilling.example",
+    "stage": "closedwon",
+    "amount": 113500,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-10-19T00:00:00+00:00",
+    "closed_at": "2026-11-20T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0052",
+    "name": "Copper Ortho - New Business",
+    "domain": "copperortho.example",
+    "stage": "closedwon",
+    "amount": 27500,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-05-04T00:00:00+00:00",
+    "closed_at": "2026-06-30T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0053",
+    "name": "Tandem Scribe - New Business",
+    "domain": "tandemscribe.example",
+    "stage": "closedlost",
+    "amount": 9500,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-10-12T00:00:00+00:00",
+    "closed_at": "2026-11-17T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0054",
+    "name": "Pulse Care - New Business",
+    "domain": "pulsecare.example",
+    "stage": "closedwon",
+    "amount": 108500,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-09-08T00:00:00+00:00",
+    "closed_at": "2026-11-18T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0055",
+    "name": "Atlas Vision - New Business",
+    "domain": "atlasvision.example",
+    "stage": "closedlost",
+    "amount": 49500,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-02-24T00:00:00+00:00",
+    "closed_at": "2026-03-10T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0056",
+    "name": "Clear Ledger - New Business",
+    "domain": "clearledger.example",
+    "stage": "closedwon",
+    "amount": 106000,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-07-09T00:00:00+00:00",
+    "closed_at": "2026-09-08T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0057",
+    "name": "North Path - New Business",
+    "domain": "northpath.example",
+    "stage": "qualifiedtobuy",
+    "amount": 15500,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-07-13T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0058",
+    "name": "Beacon Flow - New Business",
+    "domain": "beaconflow.example",
+    "stage": "closedwon",
+    "amount": 10500,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-09-24T00:00:00+00:00",
+    "closed_at": "2026-10-24T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0059",
+    "name": "Bright Ledger - New Business",
+    "domain": "brightledger.example",
+    "stage": "presentationscheduled",
+    "amount": 66000,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-02-13T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0060",
+    "name": "Willow Vision - New Business",
+    "domain": "willowvision.example",
+    "stage": "closedwon",
+    "amount": 11000,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-10-26T00:00:00+00:00",
+    "closed_at": "2026-11-16T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0061",
+    "name": "North Flow - New Business",
+    "domain": "northflow.example",
+    "stage": "closedwon",
+    "amount": 88000,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-06-16T00:00:00+00:00",
+    "closed_at": "2026-07-26T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0062",
+    "name": "Evergreen Ledger - New Business",
+    "domain": "evergreenledger.example",
+    "stage": "qualifiedtobuy",
+    "amount": 42500,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-06-23T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0063",
+    "name": "Atlas Care - New Business",
+    "domain": "atlascare.example",
+    "stage": "appointmentscheduled",
+    "amount": 28000,
+    "owner_email": "priya@example.com",
+    "created_at": "2025-11-26T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0064",
+    "name": "Summit Rx - New Business",
+    "domain": "summitrx.example",
+    "stage": "closedlost",
+    "amount": 88500,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-10-06T00:00:00+00:00",
+    "closed_at": "2026-11-15T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0065",
+    "name": "Atlas Ledger - New Business",
+    "domain": "atlasledger.example",
+    "stage": "closedlost",
+    "amount": 14000,
+    "owner_email": "maya@example.com",
+    "created_at": "2026-01-23T00:00:00+00:00",
+    "closed_at": "2026-03-14T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0066",
+    "name": "Pulse Clinic - New Business",
+    "domain": "pulseclinic.example",
+    "stage": "contractsent",
+    "amount": 110000,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-03-03T00:00:00+00:00",
+    "closed_at": null
+  },
+  {
+    "id": "hist_0067",
+    "name": "Juniper Ledger - New Business",
+    "domain": "juniperledger.example",
+    "stage": "closedwon",
+    "amount": 38500,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-01-01T00:00:00+00:00",
+    "closed_at": "2026-03-08T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0068",
+    "name": "Lumen Path - New Business",
+    "domain": "lumenpath.example",
+    "stage": "closedwon",
+    "amount": 10000,
+    "owner_email": "priya@example.com",
+    "created_at": "2026-01-12T00:00:00+00:00",
+    "closed_at": "2026-03-26T00:00:00+00:00"
+  },
+  {
+    "id": "hist_0069",
+    "name": "Harbor Health - New Business",
+    "domain": "harborhealth.example",
+    "stage": "closedwon",
+    "amount": 9500,
+    "owner_email": "diego@example.com",
+    "created_at": "2026-04-05T00:00:00+00:00",
+    "closed_at": "2026-04-25T00:00:00+00:00"
+  }
+]

@@ -1,0 +1,45 @@
+# Ideal Customer Profile for a healthcare-API / clearinghouse company.
+# Every weight is a point value; the final score is capped at 100.
+
+target_industries:
+  # industry keyword: points
+  revenue cycle management: 30
+  digital health: 25
+  telehealth: 25
+  dental software: 25
+  practice management: 25
+  behavioral health: 20
+  healthcare analytics: 15
+  health insurance: 10
+
+employee_bands:
+  # [min, max, points]  (max is inclusive)
+  - [1, 10, 5]
+  - [11, 50, 15]
+  - [51, 200, 20]
+  - [201, 1000, 15]
+  - [1001, 1000000, 8]
+
+# Buying signals: technographic or intent keywords found in the enriched record.
+signals:
+  eligibility checks: 15
+  claims processing: 15
+  x12 edi: 12
+  legacy clearinghouse: 10
+  prior authorization: 8
+  hiring rcm engineer: 8
+  raised funding: 6
+
+# Seniority of the contact who came in.
+seniority:
+  c_suite: 10
+  vp: 8
+  director: 6
+  manager: 3
+  individual_contributor: 1
+
+# Score thresholds for lifecycle stage.
+tiers:
+  A: 70   # route to an AE immediately
+  B: 45   # nurture + SDR sequence
+  C: 0    # marketing nurture only

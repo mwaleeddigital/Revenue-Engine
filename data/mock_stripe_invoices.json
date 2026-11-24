@@ -1,0 +1,2776 @@
+[
+  {
+    "id": "in_82e3c9738a76",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1077900,
+    "created": 1789603200,
+    "status_transitions": {
+      "paid_at": 1789603200
+    },
+    "customer": {
+      "id": "cus_5069077e65e7",
+      "name": "Care Rx",
+      "email": "billing@carerx.example",
+      "metadata": {
+        "domain": "carerx.example"
+      }
+    }
+  },
+  {
+    "id": "in_126e488383be",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 922400,
+    "created": 1792195200,
+    "status_transitions": {
+      "paid_at": 1792195200
+    },
+    "customer": {
+      "id": "cus_5069077e65e7",
+      "name": "Care Rx",
+      "email": "billing@carerx.example",
+      "metadata": {
+        "domain": "carerx.example"
+      }
+    }
+  },
+  {
+    "id": "in_b5f583be4390",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1007800,
+    "created": 1794787200,
+    "status_transitions": {
+      "paid_at": 1794787200
+    },
+    "customer": {
+      "id": "cus_5069077e65e7",
+      "name": "Care Rx",
+      "email": "billing@carerx.example",
+      "metadata": {
+        "domain": "carerx.example"
+      }
+    }
+  },
+  {
+    "id": "in_e76c2d20cff7",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 2444300,
+    "created": 1776038400,
+    "status_transitions": {
+      "paid_at": 1776038400
+    },
+    "customer": {
+      "id": "cus_dc8894835237",
+      "name": "Juniper Therapy",
+      "email": "billing@junipertherapy.example",
+      "metadata": {
+        "domain": "junipertherapy.example"
+      }
+    }
+  },
+  {
+    "id": "in_4bb560fa86a0",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 2260800,
+    "created": 1778630400,
+    "status_transitions": {
+      "paid_at": 1778630400
+    },
+    "customer": {
+      "id": "cus_dc8894835237",
+      "name": "Juniper Therapy",
+      "email": "billing@junipertherapy.example",
+      "metadata": {
+        "domain": "junipertherapy.example"
+      }
+    }
+  },
+  {
+    "id": "in_9039cddda66c",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1689200,
+    "created": 1781222400,
+    "status_transitions": {
+      "paid_at": 1781222400
+    },
+    "customer": {
+      "id": "cus_dc8894835237",
+      "name": "Juniper Therapy",
+      "email": "billing@junipertherapy.example",
+      "metadata": {
+        "domain": "junipertherapy.example"
+      }
+    }
+  },
+  {
+    "id": "in_32069148ac6e",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 2221500,
+    "created": 1783814400,
+    "status_transitions": {
+      "paid_at": 1783814400
+    },
+    "customer": {
+      "id": "cus_dc8894835237",
+      "name": "Juniper Therapy",
+      "email": "billing@junipertherapy.example",
+      "metadata": {
+        "domain": "junipertherapy.example"
+      }
+    }
+  },
+  {
+    "id": "in_52dd8aefce45",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 2057800,
+    "created": 1786406400,
+    "status_transitions": {
+      "paid_at": 1786406400
+    },
+    "customer": {
+      "id": "cus_dc8894835237",
+      "name": "Juniper Therapy",
+      "email": "billing@junipertherapy.example",
+      "metadata": {
+        "domain": "junipertherapy.example"
+      }
+    }
+  },
+  {
+    "id": "in_f8a66da9fc8f",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 2095800,
+    "created": 1788998400,
+    "status_transitions": {
+      "paid_at": 1788998400
+    },
+    "customer": {
+      "id": "cus_dc8894835237",
+      "name": "Juniper Therapy",
+      "email": "billing@junipertherapy.example",
+      "metadata": {
+        "domain": "junipertherapy.example"
+      }
+    }
+  },
+  {
+    "id": "in_dd8ca02f6772",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 2110000,
+    "created": 1791590400,
+    "status_transitions": {
+      "paid_at": 1791590400
+    },
+    "customer": {
+      "id": "cus_dc8894835237",
+      "name": "Juniper Therapy",
+      "email": "billing@junipertherapy.example",
+      "metadata": {
+        "domain": "junipertherapy.example"
+      }
+    }
+  },
+  {
+    "id": "in_f63966bffc83",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1808300,
+    "created": 1794182400,
+    "status_transitions": {
+      "paid_at": 1794182400
+    },
+    "customer": {
+      "id": "cus_dc8894835237",
+      "name": "Juniper Therapy",
+      "email": "billing@junipertherapy.example",
+      "metadata": {
+        "domain": "junipertherapy.example"
+      }
+    }
+  },
+  {
+    "id": "in_a8107b114485",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 2077500,
+    "created": 1783123200,
+    "status_transitions": {
+      "paid_at": 1783123200
+    },
+    "customer": {
+      "id": "cus_396a5cd2e63b",
+      "name": "Pulse Scribe",
+      "email": "billing@pulsescribe.example",
+      "metadata": {
+        "domain": "pulsescribe.example"
+      }
+    }
+  },
+  {
+    "id": "in_dd814c9fb3c7",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1871300,
+    "created": 1785715200,
+    "status_transitions": {
+      "paid_at": 1785715200
+    },
+    "customer": {
+      "id": "cus_396a5cd2e63b",
+      "name": "Pulse Scribe",
+      "email": "billing@pulsescribe.example",
+      "metadata": {
+        "domain": "pulsescribe.example"
+      }
+    }
+  },
+  {
+    "id": "in_a23de2962ee0",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1666200,
+    "created": 1788307200,
+    "status_transitions": {
+      "paid_at": 1788307200
+    },
+    "customer": {
+      "id": "cus_396a5cd2e63b",
+      "name": "Pulse Scribe",
+      "email": "billing@pulsescribe.example",
+      "metadata": {
+        "domain": "pulsescribe.example"
+      }
+    }
+  },
+  {
+    "id": "in_38f430581eb8",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1453200,
+    "created": 1790899200,
+    "status_transitions": {
+      "paid_at": 1790899200
+    },
+    "customer": {
+      "id": "cus_396a5cd2e63b",
+      "name": "Pulse Scribe",
+      "email": "billing@pulsescribe.example",
+      "metadata": {
+        "domain": "pulsescribe.example"
+      }
+    }
+  },
+  {
+    "id": "in_b0fc72853369",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1892500,
+    "created": 1793491200,
+    "status_transitions": {
+      "paid_at": 1793491200
+    },
+    "customer": {
+      "id": "cus_396a5cd2e63b",
+      "name": "Pulse Scribe",
+      "email": "billing@pulsescribe.example",
+      "metadata": {
+        "domain": "pulsescribe.example"
+      }
+    }
+  },
+  {
+    "id": "in_2e353a2cb393",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 680000,
+    "created": 1778630400,
+    "status_transitions": {
+      "paid_at": 1778630400
+    },
+    "customer": {
+      "id": "cus_991c960534c4",
+      "name": "Pulse Rx",
+      "email": "billing@pulserx.example",
+      "metadata": {
+        "domain": "pulserx.example"
+      }
+    }
+  },
+  {
+    "id": "in_8c5133ec092f",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 881700,
+    "created": 1781222400,
+    "status_transitions": {
+      "paid_at": 1781222400
+    },
+    "customer": {
+      "id": "cus_991c960534c4",
+      "name": "Pulse Rx",
+      "email": "billing@pulserx.example",
+      "metadata": {
+        "domain": "pulserx.example"
+      }
+    }
+  },
+  {
+    "id": "in_dcb738a47180",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 819300,
+    "created": 1783814400,
+    "status_transitions": {
+      "paid_at": 1783814400
+    },
+    "customer": {
+      "id": "cus_991c960534c4",
+      "name": "Pulse Rx",
+      "email": "billing@pulserx.example",
+      "metadata": {
+        "domain": "pulserx.example"
+      }
+    }
+  },
+  {
+    "id": "in_184fa6510ba3",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 844300,
+    "created": 1786406400,
+    "status_transitions": {
+      "paid_at": 1786406400
+    },
+    "customer": {
+      "id": "cus_991c960534c4",
+      "name": "Pulse Rx",
+      "email": "billing@pulserx.example",
+      "metadata": {
+        "domain": "pulserx.example"
+      }
+    }
+  },
+  {
+    "id": "in_4065ab94c668",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 659100,
+    "created": 1788998400,
+    "status_transitions": {
+      "paid_at": 1788998400
+    },
+    "customer": {
+      "id": "cus_991c960534c4",
+      "name": "Pulse Rx",
+      "email": "billing@pulserx.example",
+      "metadata": {
+        "domain": "pulserx.example"
+      }
+    }
+  },
+  {
+    "id": "in_8dd43a1c07c9",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 807700,
+    "created": 1791590400,
+    "status_transitions": {
+      "paid_at": 1791590400
+    },
+    "customer": {
+      "id": "cus_991c960534c4",
+      "name": "Pulse Rx",
+      "email": "billing@pulserx.example",
+      "metadata": {
+        "domain": "pulserx.example"
+      }
+    }
+  },
+  {
+    "id": "in_929c8a8dd460",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 736200,
+    "created": 1794182400,
+    "status_transitions": {
+      "paid_at": 1794182400
+    },
+    "customer": {
+      "id": "cus_991c960534c4",
+      "name": "Pulse Rx",
+      "email": "billing@pulserx.example",
+      "metadata": {
+        "domain": "pulserx.example"
+      }
+    }
+  },
+  {
+    "id": "in_9e68c6b2ada6",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 124400,
+    "created": 1789689600,
+    "status_transitions": {
+      "paid_at": 1789689600
+    },
+    "customer": {
+      "id": "cus_538fcad71221",
+      "name": "Tandem Therapy",
+      "email": "billing@tandemtherapy.example",
+      "metadata": {
+        "domain": "tandemtherapy.example"
+      }
+    }
+  },
+  {
+    "id": "in_0c163ca59efd",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 120000,
+    "created": 1792281600,
+    "status_transitions": {
+      "paid_at": 1792281600
+    },
+    "customer": {
+      "id": "cus_538fcad71221",
+      "name": "Tandem Therapy",
+      "email": "billing@tandemtherapy.example",
+      "metadata": {
+        "domain": "tandemtherapy.example"
+      }
+    }
+  },
+  {
+    "id": "in_b3b103e240e9",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 137400,
+    "created": 1794873600,
+    "status_transitions": {
+      "paid_at": 1794873600
+    },
+    "customer": {
+      "id": "cus_538fcad71221",
+      "name": "Tandem Therapy",
+      "email": "billing@tandemtherapy.example",
+      "metadata": {
+        "domain": "tandemtherapy.example"
+      }
+    }
+  },
+  {
+    "id": "in_4170d35c84cd",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 135600,
+    "created": 1782604800,
+    "status_transitions": {
+      "paid_at": 1782604800
+    },
+    "customer": {
+      "id": "cus_51a2d79ada2b",
+      "name": "Atlas Chart",
+      "email": "billing@atlaschart.example",
+      "metadata": {
+        "domain": "atlaschart.example"
+      }
+    }
+  },
+  {
+    "id": "in_835f5f7de002",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 108600,
+    "created": 1785196800,
+    "status_transitions": {
+      "paid_at": 1785196800
+    },
+    "customer": {
+      "id": "cus_51a2d79ada2b",
+      "name": "Atlas Chart",
+      "email": "billing@atlaschart.example",
+      "metadata": {
+        "domain": "atlaschart.example"
+      }
+    }
+  },
+  {
+    "id": "in_5b61f2b21514",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 138300,
+    "created": 1787788800,
+    "status_transitions": {
+      "paid_at": 1787788800
+    },
+    "customer": {
+      "id": "cus_51a2d79ada2b",
+      "name": "Atlas Chart",
+      "email": "billing@atlaschart.example",
+      "metadata": {
+        "domain": "atlaschart.example"
+      }
+    }
+  },
+  {
+    "id": "in_d1090b231039",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 137600,
+    "created": 1790380800,
+    "status_transitions": {
+      "paid_at": 1790380800
+    },
+    "customer": {
+      "id": "cus_51a2d79ada2b",
+      "name": "Atlas Chart",
+      "email": "billing@atlaschart.example",
+      "metadata": {
+        "domain": "atlaschart.example"
+      }
+    }
+  },
+  {
+    "id": "in_5b1119825a91",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 131900,
+    "created": 1792972800,
+    "status_transitions": {
+      "paid_at": 1792972800
+    },
+    "customer": {
+      "id": "cus_51a2d79ada2b",
+      "name": "Atlas Chart",
+      "email": "billing@atlaschart.example",
+      "metadata": {
+        "domain": "atlaschart.example"
+      }
+    }
+  },
+  {
+    "id": "in_617dab68a70e",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1129500,
+    "created": 1794441600,
+    "status_transitions": {
+      "paid_at": 1794441600
+    },
+    "customer": {
+      "id": "cus_c1e7415dfa7f",
+      "name": "Halcyon Rx",
+      "email": "billing@halcyonrx.example",
+      "metadata": {
+        "domain": "halcyonrx.example"
+      }
+    }
+  },
+  {
+    "id": "in_065603887155",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 133200,
+    "created": 1792108800,
+    "status_transitions": {
+      "paid_at": 1792108800
+    },
+    "customer": {
+      "id": "cus_5a0fb1517f89",
+      "name": "Beacon Chart",
+      "email": "billing@beaconchart.example",
+      "metadata": {
+        "domain": "beaconchart.example"
+      }
+    }
+  },
+  {
+    "id": "in_7cb726a391d7",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 106900,
+    "created": 1794700800,
+    "status_transitions": {
+      "paid_at": 1794700800
+    },
+    "customer": {
+      "id": "cus_5a0fb1517f89",
+      "name": "Beacon Chart",
+      "email": "billing@beaconchart.example",
+      "metadata": {
+        "domain": "beaconchart.example"
+      }
+    }
+  },
+  {
+    "id": "in_d17b9ed3e976",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 88000,
+    "created": 1777075200,
+    "status_transitions": {
+      "paid_at": 1777075200
+    },
+    "customer": {
+      "id": "cus_a1dcbdb8e71a",
+      "name": "Atlas Billing",
+      "email": "billing@atlasbilling.example",
+      "metadata": {
+        "domain": "atlasbilling.example"
+      }
+    }
+  },
+  {
+    "id": "in_647f99975e05",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 110800,
+    "created": 1779667200,
+    "status_transitions": {
+      "paid_at": 1779667200
+    },
+    "customer": {
+      "id": "cus_a1dcbdb8e71a",
+      "name": "Atlas Billing",
+      "email": "billing@atlasbilling.example",
+      "metadata": {
+        "domain": "atlasbilling.example"
+      }
+    }
+  },
+  {
+    "id": "in_2885f7b00117",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 118700,
+    "created": 1782259200,
+    "status_transitions": {
+      "paid_at": 1782259200
+    },
+    "customer": {
+      "id": "cus_a1dcbdb8e71a",
+      "name": "Atlas Billing",
+      "email": "billing@atlasbilling.example",
+      "metadata": {
+        "domain": "atlasbilling.example"
+      }
+    }
+  },
+  {
+    "id": "in_64b672d69b79",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 112700,
+    "created": 1784851200,
+    "status_transitions": {
+      "paid_at": 1784851200
+    },
+    "customer": {
+      "id": "cus_a1dcbdb8e71a",
+      "name": "Atlas Billing",
+      "email": "billing@atlasbilling.example",
+      "metadata": {
+        "domain": "atlasbilling.example"
+      }
+    }
+  },
+  {
+    "id": "in_9c60f53a1344",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 94200,
+    "created": 1787443200,
+    "status_transitions": {
+      "paid_at": 1787443200
+    },
+    "customer": {
+      "id": "cus_a1dcbdb8e71a",
+      "name": "Atlas Billing",
+      "email": "billing@atlasbilling.example",
+      "metadata": {
+        "domain": "atlasbilling.example"
+      }
+    }
+  },
+  {
+    "id": "in_544b5c6611ff",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 105700,
+    "created": 1790035200,
+    "status_transitions": {
+      "paid_at": 1790035200
+    },
+    "customer": {
+      "id": "cus_a1dcbdb8e71a",
+      "name": "Atlas Billing",
+      "email": "billing@atlasbilling.example",
+      "metadata": {
+        "domain": "atlasbilling.example"
+      }
+    }
+  },
+  {
+    "id": "in_e4dc4fae8978",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 106100,
+    "created": 1792627200,
+    "status_transitions": {
+      "paid_at": 1792627200
+    },
+    "customer": {
+      "id": "cus_a1dcbdb8e71a",
+      "name": "Atlas Billing",
+      "email": "billing@atlasbilling.example",
+      "metadata": {
+        "domain": "atlasbilling.example"
+      }
+    }
+  },
+  {
+    "id": "in_93b954d49c9b",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 950700,
+    "created": 1789689600,
+    "status_transitions": {
+      "paid_at": 1789689600
+    },
+    "customer": {
+      "id": "cus_21ed8ae27992",
+      "name": "Tandem Rx",
+      "email": "billing@tandemrx.example",
+      "metadata": {
+        "domain": "tandemrx.example"
+      }
+    }
+  },
+  {
+    "id": "in_5a8aeffa41eb",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 864500,
+    "created": 1792281600,
+    "status_transitions": {
+      "paid_at": 1792281600
+    },
+    "customer": {
+      "id": "cus_21ed8ae27992",
+      "name": "Tandem Rx",
+      "email": "billing@tandemrx.example",
+      "metadata": {
+        "domain": "tandemrx.example"
+      }
+    }
+  },
+  {
+    "id": "in_944355e3aa7e",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 813100,
+    "created": 1794873600,
+    "status_transitions": {
+      "paid_at": 1794873600
+    },
+    "customer": {
+      "id": "cus_21ed8ae27992",
+      "name": "Tandem Rx",
+      "email": "billing@tandemrx.example",
+      "metadata": {
+        "domain": "tandemrx.example"
+      }
+    }
+  },
+  {
+    "id": "in_ba1a2555070b",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1215400,
+    "created": 1775779200,
+    "status_transitions": {
+      "paid_at": 1775779200
+    },
+    "customer": {
+      "id": "cus_edf2755685b8",
+      "name": "Cedar Scribe",
+      "email": "billing@cedarscribe.example",
+      "metadata": {
+        "domain": "cedarscribe.example"
+      }
+    }
+  },
+  {
+    "id": "in_626a45cd7f08",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1565700,
+    "created": 1778371200,
+    "status_transitions": {
+      "paid_at": 1778371200
+    },
+    "customer": {
+      "id": "cus_edf2755685b8",
+      "name": "Cedar Scribe",
+      "email": "billing@cedarscribe.example",
+      "metadata": {
+        "domain": "cedarscribe.example"
+      }
+    }
+  },
+  {
+    "id": "in_fdc980001cf5",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1343100,
+    "created": 1780963200,
+    "status_transitions": {
+      "paid_at": 1780963200
+    },
+    "customer": {
+      "id": "cus_edf2755685b8",
+      "name": "Cedar Scribe",
+      "email": "billing@cedarscribe.example",
+      "metadata": {
+        "domain": "cedarscribe.example"
+      }
+    }
+  },
+  {
+    "id": "in_92d291a76acc",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1336800,
+    "created": 1783555200,
+    "status_transitions": {
+      "paid_at": 1783555200
+    },
+    "customer": {
+      "id": "cus_edf2755685b8",
+      "name": "Cedar Scribe",
+      "email": "billing@cedarscribe.example",
+      "metadata": {
+        "domain": "cedarscribe.example"
+      }
+    }
+  },
+  {
+    "id": "in_239bf4fb5de4",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1485800,
+    "created": 1786147200,
+    "status_transitions": {
+      "paid_at": 1786147200
+    },
+    "customer": {
+      "id": "cus_edf2755685b8",
+      "name": "Cedar Scribe",
+      "email": "billing@cedarscribe.example",
+      "metadata": {
+        "domain": "cedarscribe.example"
+      }
+    }
+  },
+  {
+    "id": "in_ea4108bb8941",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1745600,
+    "created": 1788739200,
+    "status_transitions": {
+      "paid_at": 1788739200
+    },
+    "customer": {
+      "id": "cus_edf2755685b8",
+      "name": "Cedar Scribe",
+      "email": "billing@cedarscribe.example",
+      "metadata": {
+        "domain": "cedarscribe.example"
+      }
+    }
+  },
+  {
+    "id": "in_1862c55a8a05",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1504000,
+    "created": 1791331200,
+    "status_transitions": {
+      "paid_at": 1791331200
+    },
+    "customer": {
+      "id": "cus_edf2755685b8",
+      "name": "Cedar Scribe",
+      "email": "billing@cedarscribe.example",
+      "metadata": {
+        "domain": "cedarscribe.example"
+      }
+    }
+  },
+  {
+    "id": "in_6d1ec6386c01",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1678500,
+    "created": 1793923200,
+    "status_transitions": {
+      "paid_at": 1793923200
+    },
+    "customer": {
+      "id": "cus_edf2755685b8",
+      "name": "Cedar Scribe",
+      "email": "billing@cedarscribe.example",
+      "metadata": {
+        "domain": "cedarscribe.example"
+      }
+    }
+  },
+  {
+    "id": "in_df703cf00bb0",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 963000,
+    "created": 1770940800,
+    "status_transitions": {
+      "paid_at": 1770940800
+    },
+    "customer": {
+      "id": "cus_718a20f83bcd",
+      "name": "Halcyon Dental",
+      "email": "billing@halcyondental.example",
+      "metadata": {
+        "domain": "halcyondental.example"
+      }
+    }
+  },
+  {
+    "id": "in_ae6b2421fd8c",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 964200,
+    "created": 1773532800,
+    "status_transitions": {
+      "paid_at": 1773532800
+    },
+    "customer": {
+      "id": "cus_718a20f83bcd",
+      "name": "Halcyon Dental",
+      "email": "billing@halcyondental.example",
+      "metadata": {
+        "domain": "halcyondental.example"
+      }
+    }
+  },
+  {
+    "id": "in_c369f6845dd6",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 725000,
+    "created": 1776124800,
+    "status_transitions": {
+      "paid_at": 1776124800
+    },
+    "customer": {
+      "id": "cus_718a20f83bcd",
+      "name": "Halcyon Dental",
+      "email": "billing@halcyondental.example",
+      "metadata": {
+        "domain": "halcyondental.example"
+      }
+    }
+  },
+  {
+    "id": "in_82475cd6d689",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 813900,
+    "created": 1778716800,
+    "status_transitions": {
+      "paid_at": 1778716800
+    },
+    "customer": {
+      "id": "cus_718a20f83bcd",
+      "name": "Halcyon Dental",
+      "email": "billing@halcyondental.example",
+      "metadata": {
+        "domain": "halcyondental.example"
+      }
+    }
+  },
+  {
+    "id": "in_59b53ec59d56",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 982800,
+    "created": 1781308800,
+    "status_transitions": {
+      "paid_at": 1781308800
+    },
+    "customer": {
+      "id": "cus_718a20f83bcd",
+      "name": "Halcyon Dental",
+      "email": "billing@halcyondental.example",
+      "metadata": {
+        "domain": "halcyondental.example"
+      }
+    }
+  },
+  {
+    "id": "in_67edb7377a86",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 989300,
+    "created": 1783900800,
+    "status_transitions": {
+      "paid_at": 1783900800
+    },
+    "customer": {
+      "id": "cus_718a20f83bcd",
+      "name": "Halcyon Dental",
+      "email": "billing@halcyondental.example",
+      "metadata": {
+        "domain": "halcyondental.example"
+      }
+    }
+  },
+  {
+    "id": "in_5653b44817f2",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 811600,
+    "created": 1786492800,
+    "status_transitions": {
+      "paid_at": 1786492800
+    },
+    "customer": {
+      "id": "cus_718a20f83bcd",
+      "name": "Halcyon Dental",
+      "email": "billing@halcyondental.example",
+      "metadata": {
+        "domain": "halcyondental.example"
+      }
+    }
+  },
+  {
+    "id": "in_fd09e237b324",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 922900,
+    "created": 1789084800,
+    "status_transitions": {
+      "paid_at": 1789084800
+    },
+    "customer": {
+      "id": "cus_718a20f83bcd",
+      "name": "Halcyon Dental",
+      "email": "billing@halcyondental.example",
+      "metadata": {
+        "domain": "halcyondental.example"
+      }
+    }
+  },
+  {
+    "id": "in_5e0680f4a9f6",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 959500,
+    "created": 1791676800,
+    "status_transitions": {
+      "paid_at": 1791676800
+    },
+    "customer": {
+      "id": "cus_718a20f83bcd",
+      "name": "Halcyon Dental",
+      "email": "billing@halcyondental.example",
+      "metadata": {
+        "domain": "halcyondental.example"
+      }
+    }
+  },
+  {
+    "id": "in_3c1ccf28e54f",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 996300,
+    "created": 1794268800,
+    "status_transitions": {
+      "paid_at": 1794268800
+    },
+    "customer": {
+      "id": "cus_718a20f83bcd",
+      "name": "Halcyon Dental",
+      "email": "billing@halcyondental.example",
+      "metadata": {
+        "domain": "halcyondental.example"
+      }
+    }
+  },
+  {
+    "id": "in_10fa96380ea0",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 356400,
+    "created": 1778803200,
+    "status_transitions": {
+      "paid_at": 1778803200
+    },
+    "customer": {
+      "id": "cus_96c15471c8a5",
+      "name": "Kindred Vision",
+      "email": "billing@kindredvision.example",
+      "metadata": {
+        "domain": "kindredvision.example"
+      }
+    }
+  },
+  {
+    "id": "in_4ef9b8484ea9",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 264700,
+    "created": 1781395200,
+    "status_transitions": {
+      "paid_at": 1781395200
+    },
+    "customer": {
+      "id": "cus_96c15471c8a5",
+      "name": "Kindred Vision",
+      "email": "billing@kindredvision.example",
+      "metadata": {
+        "domain": "kindredvision.example"
+      }
+    }
+  },
+  {
+    "id": "in_8d209267f1d4",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 277300,
+    "created": 1783987200,
+    "status_transitions": {
+      "paid_at": 1783987200
+    },
+    "customer": {
+      "id": "cus_96c15471c8a5",
+      "name": "Kindred Vision",
+      "email": "billing@kindredvision.example",
+      "metadata": {
+        "domain": "kindredvision.example"
+      }
+    }
+  },
+  {
+    "id": "in_5728f73fd3aa",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 324800,
+    "created": 1786579200,
+    "status_transitions": {
+      "paid_at": 1786579200
+    },
+    "customer": {
+      "id": "cus_96c15471c8a5",
+      "name": "Kindred Vision",
+      "email": "billing@kindredvision.example",
+      "metadata": {
+        "domain": "kindredvision.example"
+      }
+    }
+  },
+  {
+    "id": "in_955630b36275",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 256500,
+    "created": 1789171200,
+    "status_transitions": {
+      "paid_at": 1789171200
+    },
+    "customer": {
+      "id": "cus_96c15471c8a5",
+      "name": "Kindred Vision",
+      "email": "billing@kindredvision.example",
+      "metadata": {
+        "domain": "kindredvision.example"
+      }
+    }
+  },
+  {
+    "id": "in_2dc295bd82a0",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 355800,
+    "created": 1791763200,
+    "status_transitions": {
+      "paid_at": 1791763200
+    },
+    "customer": {
+      "id": "cus_96c15471c8a5",
+      "name": "Kindred Vision",
+      "email": "billing@kindredvision.example",
+      "metadata": {
+        "domain": "kindredvision.example"
+      }
+    }
+  },
+  {
+    "id": "in_fcca5a7e4dbc",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 283400,
+    "created": 1794355200,
+    "status_transitions": {
+      "paid_at": 1794355200
+    },
+    "customer": {
+      "id": "cus_96c15471c8a5",
+      "name": "Kindred Vision",
+      "email": "billing@kindredvision.example",
+      "metadata": {
+        "domain": "kindredvision.example"
+      }
+    }
+  },
+  {
+    "id": "in_05e88be66eec",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1163800,
+    "created": 1792627200,
+    "status_transitions": {
+      "paid_at": 1792627200
+    },
+    "customer": {
+      "id": "cus_c0005cf80935",
+      "name": "North Ledger",
+      "email": "billing@northledger.example",
+      "metadata": {
+        "domain": "northledger.example"
+      }
+    }
+  },
+  {
+    "id": "in_334972aacd6d",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 738700,
+    "created": 1787443200,
+    "status_transitions": {
+      "paid_at": 1787443200
+    },
+    "customer": {
+      "id": "cus_1b806aefe0b1",
+      "name": "Summit Dental",
+      "email": "billing@summitdental.example",
+      "metadata": {
+        "domain": "summitdental.example"
+      }
+    }
+  },
+  {
+    "id": "in_dd33485acab3",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1026100,
+    "created": 1790035200,
+    "status_transitions": {
+      "paid_at": 1790035200
+    },
+    "customer": {
+      "id": "cus_1b806aefe0b1",
+      "name": "Summit Dental",
+      "email": "billing@summitdental.example",
+      "metadata": {
+        "domain": "summitdental.example"
+      }
+    }
+  },
+  {
+    "id": "in_325b197d69ba",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 893200,
+    "created": 1792627200,
+    "status_transitions": {
+      "paid_at": 1792627200
+    },
+    "customer": {
+      "id": "cus_1b806aefe0b1",
+      "name": "Summit Dental",
+      "email": "billing@summitdental.example",
+      "metadata": {
+        "domain": "summitdental.example"
+      }
+    }
+  },
+  {
+    "id": "in_070fec425fce",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 73700,
+    "created": 1792195200,
+    "status_transitions": {
+      "paid_at": 1792195200
+    },
+    "customer": {
+      "id": "cus_7468d825a2d2",
+      "name": "Pulse Ortho",
+      "email": "billing@pulseortho.example",
+      "metadata": {
+        "domain": "pulseortho.example"
+      }
+    }
+  },
+  {
+    "id": "in_de2353a5e589",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 62300,
+    "created": 1794787200,
+    "status_transitions": {
+      "paid_at": 1794787200
+    },
+    "customer": {
+      "id": "cus_7468d825a2d2",
+      "name": "Pulse Ortho",
+      "email": "billing@pulseortho.example",
+      "metadata": {
+        "domain": "pulseortho.example"
+      }
+    }
+  },
+  {
+    "id": "in_cbd76a0db8b0",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 752900,
+    "created": 1794960000,
+    "status_transitions": {
+      "paid_at": 1794960000
+    },
+    "customer": {
+      "id": "cus_5541a687ad3b",
+      "name": "Summit Chart",
+      "email": "billing@summitchart.example",
+      "metadata": {
+        "domain": "summitchart.example"
+      }
+    }
+  },
+  {
+    "id": "in_58176c58e587",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 93100,
+    "created": 1795132800,
+    "status_transitions": {
+      "paid_at": 1795132800
+    },
+    "customer": {
+      "id": "cus_68df9bbddd68",
+      "name": "Lumen Scribe",
+      "email": "billing@lumenscribe.example",
+      "metadata": {
+        "domain": "lumenscribe.example"
+      }
+    }
+  },
+  {
+    "id": "in_a7c5198be250",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 858600,
+    "created": 1772928000,
+    "status_transitions": {
+      "paid_at": 1772928000
+    },
+    "customer": {
+      "id": "cus_e97b5e2fb84c",
+      "name": "Copper Vision",
+      "email": "billing@coppervision.example",
+      "metadata": {
+        "domain": "coppervision.example"
+      }
+    }
+  },
+  {
+    "id": "in_5cccfa1338f6",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 938900,
+    "created": 1775520000,
+    "status_transitions": {
+      "paid_at": 1775520000
+    },
+    "customer": {
+      "id": "cus_e97b5e2fb84c",
+      "name": "Copper Vision",
+      "email": "billing@coppervision.example",
+      "metadata": {
+        "domain": "coppervision.example"
+      }
+    }
+  },
+  {
+    "id": "in_3a69a0fffd2e",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 728200,
+    "created": 1778112000,
+    "status_transitions": {
+      "paid_at": 1778112000
+    },
+    "customer": {
+      "id": "cus_e97b5e2fb84c",
+      "name": "Copper Vision",
+      "email": "billing@coppervision.example",
+      "metadata": {
+        "domain": "coppervision.example"
+      }
+    }
+  },
+  {
+    "id": "in_1704faa55475",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 808300,
+    "created": 1780704000,
+    "status_transitions": {
+      "paid_at": 1780704000
+    },
+    "customer": {
+      "id": "cus_e97b5e2fb84c",
+      "name": "Copper Vision",
+      "email": "billing@coppervision.example",
+      "metadata": {
+        "domain": "coppervision.example"
+      }
+    }
+  },
+  {
+    "id": "in_22579fe7be99",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 979800,
+    "created": 1783296000,
+    "status_transitions": {
+      "paid_at": 1783296000
+    },
+    "customer": {
+      "id": "cus_e97b5e2fb84c",
+      "name": "Copper Vision",
+      "email": "billing@coppervision.example",
+      "metadata": {
+        "domain": "coppervision.example"
+      }
+    }
+  },
+  {
+    "id": "in_80798b13d905",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 719100,
+    "created": 1785888000,
+    "status_transitions": {
+      "paid_at": 1785888000
+    },
+    "customer": {
+      "id": "cus_e97b5e2fb84c",
+      "name": "Copper Vision",
+      "email": "billing@coppervision.example",
+      "metadata": {
+        "domain": "coppervision.example"
+      }
+    }
+  },
+  {
+    "id": "in_2e8bc701ca77",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 745600,
+    "created": 1788480000,
+    "status_transitions": {
+      "paid_at": 1788480000
+    },
+    "customer": {
+      "id": "cus_e97b5e2fb84c",
+      "name": "Copper Vision",
+      "email": "billing@coppervision.example",
+      "metadata": {
+        "domain": "coppervision.example"
+      }
+    }
+  },
+  {
+    "id": "in_5d989b27af30",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 762900,
+    "created": 1791072000,
+    "status_transitions": {
+      "paid_at": 1791072000
+    },
+    "customer": {
+      "id": "cus_e97b5e2fb84c",
+      "name": "Copper Vision",
+      "email": "billing@coppervision.example",
+      "metadata": {
+        "domain": "coppervision.example"
+      }
+    }
+  },
+  {
+    "id": "in_2d6ce721ab01",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 916000,
+    "created": 1793664000,
+    "status_transitions": {
+      "paid_at": 1793664000
+    },
+    "customer": {
+      "id": "cus_e97b5e2fb84c",
+      "name": "Copper Vision",
+      "email": "billing@coppervision.example",
+      "metadata": {
+        "domain": "coppervision.example"
+      }
+    }
+  },
+  {
+    "id": "in_7fbadc1e2282",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 329400,
+    "created": 1791417600,
+    "status_transitions": {
+      "paid_at": 1791417600
+    },
+    "customer": {
+      "id": "cus_822f3e4898ec",
+      "name": "Juniper Dental",
+      "email": "billing@juniperdental.example",
+      "metadata": {
+        "domain": "juniperdental.example"
+      }
+    }
+  },
+  {
+    "id": "in_581fe98ffeeb",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 300100,
+    "created": 1794009600,
+    "status_transitions": {
+      "paid_at": 1794009600
+    },
+    "customer": {
+      "id": "cus_822f3e4898ec",
+      "name": "Juniper Dental",
+      "email": "billing@juniperdental.example",
+      "metadata": {
+        "domain": "juniperdental.example"
+      }
+    }
+  },
+  {
+    "id": "in_03f3bbbf297d",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 89300,
+    "created": 1782345600,
+    "status_transitions": {
+      "paid_at": 1782345600
+    },
+    "customer": {
+      "id": "cus_1e0e0b0270ad",
+      "name": "Atlas Therapy",
+      "email": "billing@atlastherapy.example",
+      "metadata": {
+        "domain": "atlastherapy.example"
+      }
+    }
+  },
+  {
+    "id": "in_e9e5a53cda47",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 87600,
+    "created": 1784937600,
+    "status_transitions": {
+      "paid_at": 1784937600
+    },
+    "customer": {
+      "id": "cus_1e0e0b0270ad",
+      "name": "Atlas Therapy",
+      "email": "billing@atlastherapy.example",
+      "metadata": {
+        "domain": "atlastherapy.example"
+      }
+    }
+  },
+  {
+    "id": "in_59c6dd32fac2",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 101100,
+    "created": 1787529600,
+    "status_transitions": {
+      "paid_at": 1787529600
+    },
+    "customer": {
+      "id": "cus_1e0e0b0270ad",
+      "name": "Atlas Therapy",
+      "email": "billing@atlastherapy.example",
+      "metadata": {
+        "domain": "atlastherapy.example"
+      }
+    }
+  },
+  {
+    "id": "in_6041906f7b90",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 87400,
+    "created": 1790121600,
+    "status_transitions": {
+      "paid_at": 1790121600
+    },
+    "customer": {
+      "id": "cus_1e0e0b0270ad",
+      "name": "Atlas Therapy",
+      "email": "billing@atlastherapy.example",
+      "metadata": {
+        "domain": "atlastherapy.example"
+      }
+    }
+  },
+  {
+    "id": "in_6025eb4c14e3",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 101400,
+    "created": 1792713600,
+    "status_transitions": {
+      "paid_at": 1792713600
+    },
+    "customer": {
+      "id": "cus_1e0e0b0270ad",
+      "name": "Atlas Therapy",
+      "email": "billing@atlastherapy.example",
+      "metadata": {
+        "domain": "atlastherapy.example"
+      }
+    }
+  },
+  {
+    "id": "in_a4886cf4c2f0",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 878300,
+    "created": 1784937600,
+    "status_transitions": {
+      "paid_at": 1784937600
+    },
+    "customer": {
+      "id": "cus_95201d42bab4",
+      "name": "Kindred Health",
+      "email": "billing@kindredhealth.example",
+      "metadata": {
+        "domain": "kindredhealth.example"
+      }
+    }
+  },
+  {
+    "id": "in_fe8be121af87",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 861300,
+    "created": 1787529600,
+    "status_transitions": {
+      "paid_at": 1787529600
+    },
+    "customer": {
+      "id": "cus_95201d42bab4",
+      "name": "Kindred Health",
+      "email": "billing@kindredhealth.example",
+      "metadata": {
+        "domain": "kindredhealth.example"
+      }
+    }
+  },
+  {
+    "id": "in_91ccfb3969ad",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 940100,
+    "created": 1790121600,
+    "status_transitions": {
+      "paid_at": 1790121600
+    },
+    "customer": {
+      "id": "cus_95201d42bab4",
+      "name": "Kindred Health",
+      "email": "billing@kindredhealth.example",
+      "metadata": {
+        "domain": "kindredhealth.example"
+      }
+    }
+  },
+  {
+    "id": "in_dcf27a34ffd9",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1044800,
+    "created": 1792713600,
+    "status_transitions": {
+      "paid_at": 1792713600
+    },
+    "customer": {
+      "id": "cus_95201d42bab4",
+      "name": "Kindred Health",
+      "email": "billing@kindredhealth.example",
+      "metadata": {
+        "domain": "kindredhealth.example"
+      }
+    }
+  },
+  {
+    "id": "in_7c4d0101b029",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 907500,
+    "created": 1784505600,
+    "status_transitions": {
+      "paid_at": 1784505600
+    },
+    "customer": {
+      "id": "cus_220d766b11a4",
+      "name": "Halcyon Clinic",
+      "email": "billing@halcyonclinic.example",
+      "metadata": {
+        "domain": "halcyonclinic.example"
+      }
+    }
+  },
+  {
+    "id": "in_295e3fee7e7e",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1228800,
+    "created": 1787097600,
+    "status_transitions": {
+      "paid_at": 1787097600
+    },
+    "customer": {
+      "id": "cus_220d766b11a4",
+      "name": "Halcyon Clinic",
+      "email": "billing@halcyonclinic.example",
+      "metadata": {
+        "domain": "halcyonclinic.example"
+      }
+    }
+  },
+  {
+    "id": "in_98fb9c39b3cd",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1002400,
+    "created": 1789689600,
+    "status_transitions": {
+      "paid_at": 1789689600
+    },
+    "customer": {
+      "id": "cus_220d766b11a4",
+      "name": "Halcyon Clinic",
+      "email": "billing@halcyonclinic.example",
+      "metadata": {
+        "domain": "halcyonclinic.example"
+      }
+    }
+  },
+  {
+    "id": "in_9448364a1093",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1263500,
+    "created": 1792281600,
+    "status_transitions": {
+      "paid_at": 1792281600
+    },
+    "customer": {
+      "id": "cus_220d766b11a4",
+      "name": "Halcyon Clinic",
+      "email": "billing@halcyonclinic.example",
+      "metadata": {
+        "domain": "halcyonclinic.example"
+      }
+    }
+  },
+  {
+    "id": "in_35b6c83c86b7",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 892600,
+    "created": 1794873600,
+    "status_transitions": {
+      "paid_at": 1794873600
+    },
+    "customer": {
+      "id": "cus_220d766b11a4",
+      "name": "Halcyon Clinic",
+      "email": "billing@halcyonclinic.example",
+      "metadata": {
+        "domain": "halcyonclinic.example"
+      }
+    }
+  },
+  {
+    "id": "in_80ac269afe53",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1148800,
+    "created": 1795132800,
+    "status_transitions": {
+      "paid_at": 1795132800
+    },
+    "customer": {
+      "id": "cus_fd22eb554f4f",
+      "name": "Orbit Billing",
+      "email": "billing@orbitbilling.example",
+      "metadata": {
+        "domain": "orbitbilling.example"
+      }
+    }
+  },
+  {
+    "id": "in_a46456ec141e",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 203100,
+    "created": 1782777600,
+    "status_transitions": {
+      "paid_at": 1782777600
+    },
+    "customer": {
+      "id": "cus_ef8db6b92168",
+      "name": "Copper Ortho",
+      "email": "billing@copperortho.example",
+      "metadata": {
+        "domain": "copperortho.example"
+      }
+    }
+  },
+  {
+    "id": "in_658cb76325e2",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 279000,
+    "created": 1785369600,
+    "status_transitions": {
+      "paid_at": 1785369600
+    },
+    "customer": {
+      "id": "cus_ef8db6b92168",
+      "name": "Copper Ortho",
+      "email": "billing@copperortho.example",
+      "metadata": {
+        "domain": "copperortho.example"
+      }
+    }
+  },
+  {
+    "id": "in_e51dfaca57ab",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 275600,
+    "created": 1787961600,
+    "status_transitions": {
+      "paid_at": 1787961600
+    },
+    "customer": {
+      "id": "cus_ef8db6b92168",
+      "name": "Copper Ortho",
+      "email": "billing@copperortho.example",
+      "metadata": {
+        "domain": "copperortho.example"
+      }
+    }
+  },
+  {
+    "id": "in_338d3c0f7e84",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 197800,
+    "created": 1790553600,
+    "status_transitions": {
+      "paid_at": 1790553600
+    },
+    "customer": {
+      "id": "cus_ef8db6b92168",
+      "name": "Copper Ortho",
+      "email": "billing@copperortho.example",
+      "metadata": {
+        "domain": "copperortho.example"
+      }
+    }
+  },
+  {
+    "id": "in_03eeb08054db",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 267400,
+    "created": 1793145600,
+    "status_transitions": {
+      "paid_at": 1793145600
+    },
+    "customer": {
+      "id": "cus_ef8db6b92168",
+      "name": "Copper Ortho",
+      "email": "billing@copperortho.example",
+      "metadata": {
+        "domain": "copperortho.example"
+      }
+    }
+  },
+  {
+    "id": "in_1ed61c3fc1db",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 791900,
+    "created": 1794960000,
+    "status_transitions": {
+      "paid_at": 1794960000
+    },
+    "customer": {
+      "id": "cus_f206e3cd2f2a",
+      "name": "Pulse Care",
+      "email": "billing@pulsecare.example",
+      "metadata": {
+        "domain": "pulsecare.example"
+      }
+    }
+  },
+  {
+    "id": "in_87a91cc3d47f",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 927800,
+    "created": 1788825600,
+    "status_transitions": {
+      "paid_at": 1788825600
+    },
+    "customer": {
+      "id": "cus_ba81d29ce5c8",
+      "name": "Clear Ledger",
+      "email": "billing@clearledger.example",
+      "metadata": {
+        "domain": "clearledger.example"
+      }
+    }
+  },
+  {
+    "id": "in_f50d7f0b528b",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 875800,
+    "created": 1791417600,
+    "status_transitions": {
+      "paid_at": 1791417600
+    },
+    "customer": {
+      "id": "cus_ba81d29ce5c8",
+      "name": "Clear Ledger",
+      "email": "billing@clearledger.example",
+      "metadata": {
+        "domain": "clearledger.example"
+      }
+    }
+  },
+  {
+    "id": "in_f872597500fe",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1075400,
+    "created": 1794009600,
+    "status_transitions": {
+      "paid_at": 1794009600
+    },
+    "customer": {
+      "id": "cus_ba81d29ce5c8",
+      "name": "Clear Ledger",
+      "email": "billing@clearledger.example",
+      "metadata": {
+        "domain": "clearledger.example"
+      }
+    }
+  },
+  {
+    "id": "in_324a0b0ead10",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 76800,
+    "created": 1792800000,
+    "status_transitions": {
+      "paid_at": 1792800000
+    },
+    "customer": {
+      "id": "cus_a27010a4f25d",
+      "name": "Beacon Flow",
+      "email": "billing@beaconflow.example",
+      "metadata": {
+        "domain": "beaconflow.example"
+      }
+    }
+  },
+  {
+    "id": "in_690eb0b6b765",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 98000,
+    "created": 1794787200,
+    "status_transitions": {
+      "paid_at": 1794787200
+    },
+    "customer": {
+      "id": "cus_6eb12aa3f040",
+      "name": "Willow Vision",
+      "email": "billing@willowvision.example",
+      "metadata": {
+        "domain": "willowvision.example"
+      }
+    }
+  },
+  {
+    "id": "in_c2ce631784f7",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 908700,
+    "created": 1785024000,
+    "status_transitions": {
+      "paid_at": 1785024000
+    },
+    "customer": {
+      "id": "cus_4c334c4c243e",
+      "name": "North Flow",
+      "email": "billing@northflow.example",
+      "metadata": {
+        "domain": "northflow.example"
+      }
+    }
+  },
+  {
+    "id": "in_cdc268f3f465",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 736400,
+    "created": 1787616000,
+    "status_transitions": {
+      "paid_at": 1787616000
+    },
+    "customer": {
+      "id": "cus_4c334c4c243e",
+      "name": "North Flow",
+      "email": "billing@northflow.example",
+      "metadata": {
+        "domain": "northflow.example"
+      }
+    }
+  },
+  {
+    "id": "in_a28eff9430f4",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 665300,
+    "created": 1790208000,
+    "status_transitions": {
+      "paid_at": 1790208000
+    },
+    "customer": {
+      "id": "cus_4c334c4c243e",
+      "name": "North Flow",
+      "email": "billing@northflow.example",
+      "metadata": {
+        "domain": "northflow.example"
+      }
+    }
+  },
+  {
+    "id": "in_80449b9abe04",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 624900,
+    "created": 1792800000,
+    "status_transitions": {
+      "paid_at": 1792800000
+    },
+    "customer": {
+      "id": "cus_4c334c4c243e",
+      "name": "North Flow",
+      "email": "billing@northflow.example",
+      "metadata": {
+        "domain": "northflow.example"
+      }
+    }
+  },
+  {
+    "id": "in_60fbde93483e",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 374300,
+    "created": 1772928000,
+    "status_transitions": {
+      "paid_at": 1772928000
+    },
+    "customer": {
+      "id": "cus_fda252644ba1",
+      "name": "Juniper Ledger",
+      "email": "billing@juniperledger.example",
+      "metadata": {
+        "domain": "juniperledger.example"
+      }
+    }
+  },
+  {
+    "id": "in_64bd106a08a6",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 318300,
+    "created": 1775520000,
+    "status_transitions": {
+      "paid_at": 1775520000
+    },
+    "customer": {
+      "id": "cus_fda252644ba1",
+      "name": "Juniper Ledger",
+      "email": "billing@juniperledger.example",
+      "metadata": {
+        "domain": "juniperledger.example"
+      }
+    }
+  },
+  {
+    "id": "in_9ce144336a4d",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 398000,
+    "created": 1778112000,
+    "status_transitions": {
+      "paid_at": 1778112000
+    },
+    "customer": {
+      "id": "cus_fda252644ba1",
+      "name": "Juniper Ledger",
+      "email": "billing@juniperledger.example",
+      "metadata": {
+        "domain": "juniperledger.example"
+      }
+    }
+  },
+  {
+    "id": "in_5277d381bdd5",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 357400,
+    "created": 1780704000,
+    "status_transitions": {
+      "paid_at": 1780704000
+    },
+    "customer": {
+      "id": "cus_fda252644ba1",
+      "name": "Juniper Ledger",
+      "email": "billing@juniperledger.example",
+      "metadata": {
+        "domain": "juniperledger.example"
+      }
+    }
+  },
+  {
+    "id": "in_8b06cc1cf866",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 281900,
+    "created": 1783296000,
+    "status_transitions": {
+      "paid_at": 1783296000
+    },
+    "customer": {
+      "id": "cus_fda252644ba1",
+      "name": "Juniper Ledger",
+      "email": "billing@juniperledger.example",
+      "metadata": {
+        "domain": "juniperledger.example"
+      }
+    }
+  },
+  {
+    "id": "in_9ccdec87d3be",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 358000,
+    "created": 1785888000,
+    "status_transitions": {
+      "paid_at": 1785888000
+    },
+    "customer": {
+      "id": "cus_fda252644ba1",
+      "name": "Juniper Ledger",
+      "email": "billing@juniperledger.example",
+      "metadata": {
+        "domain": "juniperledger.example"
+      }
+    }
+  },
+  {
+    "id": "in_e8a34324a42f",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 370900,
+    "created": 1788480000,
+    "status_transitions": {
+      "paid_at": 1788480000
+    },
+    "customer": {
+      "id": "cus_fda252644ba1",
+      "name": "Juniper Ledger",
+      "email": "billing@juniperledger.example",
+      "metadata": {
+        "domain": "juniperledger.example"
+      }
+    }
+  },
+  {
+    "id": "in_b8b8db929b4e",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 380600,
+    "created": 1791072000,
+    "status_transitions": {
+      "paid_at": 1791072000
+    },
+    "customer": {
+      "id": "cus_fda252644ba1",
+      "name": "Juniper Ledger",
+      "email": "billing@juniperledger.example",
+      "metadata": {
+        "domain": "juniperledger.example"
+      }
+    }
+  },
+  {
+    "id": "in_7a0396e8e3c4",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 317300,
+    "created": 1793664000,
+    "status_transitions": {
+      "paid_at": 1793664000
+    },
+    "customer": {
+      "id": "cus_fda252644ba1",
+      "name": "Juniper Ledger",
+      "email": "billing@juniperledger.example",
+      "metadata": {
+        "domain": "juniperledger.example"
+      }
+    }
+  },
+  {
+    "id": "in_870834707d39",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 83000,
+    "created": 1774483200,
+    "status_transitions": {
+      "paid_at": 1774483200
+    },
+    "customer": {
+      "id": "cus_8cd3315ad03d",
+      "name": "Lumen Path",
+      "email": "billing@lumenpath.example",
+      "metadata": {
+        "domain": "lumenpath.example"
+      }
+    }
+  },
+  {
+    "id": "in_3d175da48846",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 76500,
+    "created": 1777075200,
+    "status_transitions": {
+      "paid_at": 1777075200
+    },
+    "customer": {
+      "id": "cus_8cd3315ad03d",
+      "name": "Lumen Path",
+      "email": "billing@lumenpath.example",
+      "metadata": {
+        "domain": "lumenpath.example"
+      }
+    }
+  },
+  {
+    "id": "in_d26727076e4f",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 93300,
+    "created": 1779667200,
+    "status_transitions": {
+      "paid_at": 1779667200
+    },
+    "customer": {
+      "id": "cus_8cd3315ad03d",
+      "name": "Lumen Path",
+      "email": "billing@lumenpath.example",
+      "metadata": {
+        "domain": "lumenpath.example"
+      }
+    }
+  },
+  {
+    "id": "in_a3f92d7ea28f",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 92900,
+    "created": 1782259200,
+    "status_transitions": {
+      "paid_at": 1782259200
+    },
+    "customer": {
+      "id": "cus_8cd3315ad03d",
+      "name": "Lumen Path",
+      "email": "billing@lumenpath.example",
+      "metadata": {
+        "domain": "lumenpath.example"
+      }
+    }
+  },
+  {
+    "id": "in_e4dedb1567fb",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 102400,
+    "created": 1784851200,
+    "status_transitions": {
+      "paid_at": 1784851200
+    },
+    "customer": {
+      "id": "cus_8cd3315ad03d",
+      "name": "Lumen Path",
+      "email": "billing@lumenpath.example",
+      "metadata": {
+        "domain": "lumenpath.example"
+      }
+    }
+  },
+  {
+    "id": "in_0b13e91a130f",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 92600,
+    "created": 1787443200,
+    "status_transitions": {
+      "paid_at": 1787443200
+    },
+    "customer": {
+      "id": "cus_8cd3315ad03d",
+      "name": "Lumen Path",
+      "email": "billing@lumenpath.example",
+      "metadata": {
+        "domain": "lumenpath.example"
+      }
+    }
+  },
+  {
+    "id": "in_d5055c9c7e25",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 81600,
+    "created": 1790035200,
+    "status_transitions": {
+      "paid_at": 1790035200
+    },
+    "customer": {
+      "id": "cus_8cd3315ad03d",
+      "name": "Lumen Path",
+      "email": "billing@lumenpath.example",
+      "metadata": {
+        "domain": "lumenpath.example"
+      }
+    }
+  },
+  {
+    "id": "in_1f7f6d9570ef",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 99600,
+    "created": 1792627200,
+    "status_transitions": {
+      "paid_at": 1792627200
+    },
+    "customer": {
+      "id": "cus_8cd3315ad03d",
+      "name": "Lumen Path",
+      "email": "billing@lumenpath.example",
+      "metadata": {
+        "domain": "lumenpath.example"
+      }
+    }
+  },
+  {
+    "id": "in_85c8cd9f5ec5",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 78600,
+    "created": 1777075200,
+    "status_transitions": {
+      "paid_at": 1777075200
+    },
+    "customer": {
+      "id": "cus_3cad0f844fe0",
+      "name": "Harbor Health",
+      "email": "billing@harborhealth.example",
+      "metadata": {
+        "domain": "harborhealth.example"
+      }
+    }
+  },
+  {
+    "id": "in_a98873eb085e",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 83800,
+    "created": 1779667200,
+    "status_transitions": {
+      "paid_at": 1779667200
+    },
+    "customer": {
+      "id": "cus_3cad0f844fe0",
+      "name": "Harbor Health",
+      "email": "billing@harborhealth.example",
+      "metadata": {
+        "domain": "harborhealth.example"
+      }
+    }
+  },
+  {
+    "id": "in_4a5e6542a692",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 70100,
+    "created": 1782259200,
+    "status_transitions": {
+      "paid_at": 1782259200
+    },
+    "customer": {
+      "id": "cus_3cad0f844fe0",
+      "name": "Harbor Health",
+      "email": "billing@harborhealth.example",
+      "metadata": {
+        "domain": "harborhealth.example"
+      }
+    }
+  },
+  {
+    "id": "in_1c9eb1ec8c57",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 98900,
+    "created": 1784851200,
+    "status_transitions": {
+      "paid_at": 1784851200
+    },
+    "customer": {
+      "id": "cus_3cad0f844fe0",
+      "name": "Harbor Health",
+      "email": "billing@harborhealth.example",
+      "metadata": {
+        "domain": "harborhealth.example"
+      }
+    }
+  },
+  {
+    "id": "in_bb0d7a747d27",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 81500,
+    "created": 1787443200,
+    "status_transitions": {
+      "paid_at": 1787443200
+    },
+    "customer": {
+      "id": "cus_3cad0f844fe0",
+      "name": "Harbor Health",
+      "email": "billing@harborhealth.example",
+      "metadata": {
+        "domain": "harborhealth.example"
+      }
+    }
+  },
+  {
+    "id": "in_8470c240e6b1",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 92600,
+    "created": 1790035200,
+    "status_transitions": {
+      "paid_at": 1790035200
+    },
+    "customer": {
+      "id": "cus_3cad0f844fe0",
+      "name": "Harbor Health",
+      "email": "billing@harborhealth.example",
+      "metadata": {
+        "domain": "harborhealth.example"
+      }
+    }
+  },
+  {
+    "id": "in_2169ae2045c4",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 72000,
+    "created": 1792627200,
+    "status_transitions": {
+      "paid_at": 1792627200
+    },
+    "customer": {
+      "id": "cus_3cad0f844fe0",
+      "name": "Harbor Health",
+      "email": "billing@harborhealth.example",
+      "metadata": {
+        "domain": "harborhealth.example"
+      }
+    }
+  },
+  {
+    "id": "in_571085fca490",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 645800,
+    "created": 1794960000,
+    "status_transitions": {
+      "paid_at": 1794960000
+    },
+    "customer": {
+      "id": "cus_34bc3e6f6579",
+      "name": "Evergreen Path",
+      "email": "billing@evergreenpath.example",
+      "metadata": {
+        "domain": "evergreenpath.example"
+      }
+    }
+  },
+  {
+    "id": "in_8e63048c5c58",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 941600,
+    "created": 1794960000,
+    "status_transitions": {
+      "paid_at": 1794960000
+    },
+    "customer": {
+      "id": "cus_eae51c14d899",
+      "name": "Kindred Rx",
+      "email": "billing@kindredrx.example",
+      "metadata": {
+        "domain": "kindredrx.example"
+      }
+    }
+  },
+  {
+    "id": "in_97300ec7b2e3",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1258300,
+    "created": 1794960000,
+    "status_transitions": {
+      "paid_at": 1794960000
+    },
+    "customer": {
+      "id": "cus_dff3e491db15",
+      "name": "Atlas Health",
+      "email": "billing@atlashealth.example",
+      "metadata": {
+        "domain": "atlashealth.example"
+      }
+    }
+  },
+  {
+    "id": "in_52f2eabb98b9",
+    "object": "invoice",
+    "status": "paid",
+    "currency": "usd",
+    "amount_paid": 1233300,
+    "created": 1794960000,
+    "status_transitions": {
+      "paid_at": 1794960000
+    },
+    "customer": {
+      "id": "cus_8574c704c558",
+      "name": "Kindred Path",
+      "email": "billing@kindredpath.example",
+      "metadata": {
+        "domain": "kindredpath.example"
+      }
+    }
+  }
+]

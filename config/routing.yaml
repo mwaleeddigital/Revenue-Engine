@@ -1,0 +1,29 @@
+# Lead routing rules. Evaluated top to bottom; first match wins.
+# Anything that matches no rule falls back to round-robin across `default_pool`.
+
+owners:
+  ae_east:   { name: "Maya Chen",     email: "maya@example.com",   role: AE }
+  ae_west:   { name: "Diego Alvarez", email: "diego@example.com",  role: AE }
+  ae_ent:    { name: "Priya Raman",   email: "priya@example.com",  role: AE }
+  sdr_1:     { name: "Sam Okafor",    email: "sam@example.com",    role: SDR }
+  sdr_2:     { name: "Lena Novak",    email: "lena@example.com",   role: SDR }
+  nurture:   { name: "Marketing Nurture", email: "growth@example.com", role: MKT }
+
+rules:
+  - name: enterprise
+    when: { tier: A, min_employees: 1001 }
+    assign: [ae_ent]
+  - name: tier_a_east
+    when: { tier: A, regions: [US-East] }
+    assign: [ae_east]
+  - name: tier_a_west
+    when: { tier: A, regions: [US-West, US-Central] }
+    assign: [ae_west]
+  - name: tier_b
+    when: { tier: B }
+    assign: [sdr_1, sdr_2]       # round-robin inside the rule
+  - name: tier_c
+    when: { tier: C }
+    assign: [nurture]
+
+default_pool: [sdr_1, sdr_2]
